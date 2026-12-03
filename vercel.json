@@ -8,9 +8,16 @@
     { "source": "/sitemap.xml", "destination": "/api/sitemap" },
 
     { "source": "/data/latest.json", "destination": "/api/data?mode=latest" },
+    { "source": "/data/all.json", "destination": "/api/data?mode=latest" },
+    { "source": "/data/designs.json", "destination": "/api/data?mode=latest" },
+    { "source": "/data/magnific.json", "destination": "/api/data?mode=cat&cat=freepik" },
     { "source": "/data/:cat.json", "destination": "/api/data?mode=cat&cat=:cat" },
     { "source": "/data/items/:cat/:id.json", "destination": "/api/data?mode=item&cat=:cat&id=:id" },
 
+    { "source": "/designs", "destination": "/api/page?mode=gallery&cat=all" },
+    { "source": "/designs/:id", "destination": "/api/page?mode=item&cat=all&id=:id" },
+    { "source": "/magnific", "destination": "/api/page?mode=gallery&cat=freepik" },
+    { "source": "/magnific/:id", "destination": "/api/page?mode=item&cat=freepik&id=:id" },
     { "source": "/:cat(illustrations|freepik|adobe-stock|shutterstock|pinterest|clients|premium)", "destination": "/api/page?mode=gallery&cat=:cat" },
     { "source": "/:cat(illustrations|freepik|adobe-stock|shutterstock|pinterest|clients|premium)/:id", "destination": "/api/page?mode=item&cat=:cat&id=:id" }
   ],

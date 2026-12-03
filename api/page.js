@@ -13,8 +13,11 @@ module.exports = async (req, res) => {
 };
 
 const BLURB = {
+  'all': 'Explore the complete creative archive across all platforms, styles and formats.',
+  'designs': 'Explore the complete creative archive across all platforms, styles and formats.',
   'illustrations': 'AI images turned into illustrations. Every set comes with its master prompt: copy it, use it.',
   'freepik': 'My latest contributor files on Magnific (Freepik).',
+  'magnific': 'My latest contributor files on Magnific (Freepik).',
   'adobe-stock': 'My latest contributor files on Adobe Stock.',
   'shutterstock': 'My latest contributor files on Shutterstock.',
   'pinterest': 'Designs and ideas from my Pinterest boards.',
@@ -23,21 +26,27 @@ const BLURB = {
 };
 
 async function renderGallery(req, res, cat) {
-  if (!items.CATS[cat]) { res.status(404).send('Not found'); return; }
+  if (cat === 'magnific') cat = 'freepik';
+  const isAll = cat === 'all' || cat === 'designs';
+  if (!isAll && !items.CATS[cat]) { res.status(404).send('Not found'); return; }
 
   const visible = await items.getCategoryVisibility();
-  if (!visible[cat]) { res.status(404).send('Not found'); return; }
+  if (!isAll && !visible[cat]) { res.status(404).send('Not found'); return; }
 
-  const label = items.CATS[cat];
-  const list = await items.listPublished(cat, 24);
+  const label = isAll ? 'All Designs' : items.CATS[cat];
+  const list = isAll ? await items.listPublished(null, 48) : await items.listPublished(cat, 24);
   const cover = list[0] && list[0].cover ? list[0].cover.src : null;
 
   const bodyHtml = `
   <section class="page-hero">
     <div class="wrap">
+      <div class="cat-nav-top">
+        <a class="back-link" href="/#categories">&larr; Back to Design Categories</a>
+      </div>
       <div class="eyebrow" id="g-eyebrow">Gallery</div>
       <h1 class="h1" id="g-title">${label}</h1>
       <p id="g-blurb">${BLURB[cat] || ''}</p>
+      <div class="cat-pill-bar" id="g-pills"></div>
       <div class="row">
         <input class="search" id="g-search" type="search" placeholder="Search by title" aria-label="Search by title">
         <a class="btn ghost sm" id="g-profile" href="#" target="_blank" rel="noopener" hidden>View my profile &#8599;</a>
@@ -53,7 +62,7 @@ async function renderGallery(req, res, cat) {
     req, page: 'gallery',
     title: label + ' | Adil Siddique',
     description: `${label} by Adil Siddique (addesign) — ${BLURB[cat] || ''}`,
-    canonicalPath: '/' + cat,
+    canonicalPath: isAll ? '/designs' : '/' + cat,
     ogImage: cover,
     bodyHtml
   });

@@ -55,6 +55,10 @@ function parseInfo(file) {
       out.prompt = [m[2], ...lines.slice(i + 1)].join('\n').trim();
       break;
     }
+    if (key === 'image') {                // "image:" (repeat karo) = direct hotlinked URL, local file nahi
+      (out.images || (out.images = [])).push(m[2].trim());
+      continue;
+    }
     out[key] = m[2].trim();
   }
   return out;
@@ -81,6 +85,16 @@ async function makeImage(src, dir, base, urlBase) {
   return { t: `${urlBase}/${tName}`, f: `${urlBase}/${fName}`, w: meta.width, h: meta.height, names: [tName, fName] };
 }
 
+async function measureExternal(url) {
+  // "image:" URLs ko hum download/optimize nahi karte (user ne seedha hotlink maanga hai) —
+  // bas size nikalne ke liye ek dafa fetch karte hain taake <img> layout shift na ho.
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  const meta = await sharp(buf).metadata();
+  return { t: url, f: url, w: meta.width || null, h: meta.height || null };
+}
+
 async function main() {
   mkdir(MEDIA); mkdir(DLS);
   rmrf(DATA); mkdir(DATA);
@@ -105,20 +119,35 @@ async function main() {
       const src = path.join(catDir, folder);
       const files = fs.readdirSync(src).filter(f => fs.statSync(path.join(src, f)).isFile());
       const imgs = files.filter(f => IMG.test(f)).sort(natural);
-      if (!imgs.length) { console.warn(`[!] Skip: "${cat}/${folder}" mein koi image nahi`); continue; }
-
       const info = parseInfo(path.join(src, 'info.txt'));
-      const mediaDir = path.join(MEDIA, cat, id);
-      mkdir(mediaDir);
-      const keep = new Set();
-      const images = [];
-      for (let i = 0; i < imgs.length; i++) {
-        const base = String(i + 1).padStart(2, '0');
-        const r = await makeImage(path.join(src, imgs[i]), mediaDir, base, `/media/${cat}/${id}`);
-        r.names.forEach(n => keep.add(n));
-        images.push({ t: r.t, f: r.f, w: r.w, h: r.h });
+      const externalUrls = info.images || [];
+
+      if (!imgs.length && !externalUrls.length) {
+        console.warn(`[!] Skip: "${cat}/${folder}" mein koi image nahi (na local file, na info.txt mein "image:")`);
+        continue;
       }
-      prune(mediaDir, keep);
+
+      const images = [];
+      if (imgs.length) {
+        // Local files: jaisa pehle hota tha — optimize karke public/media mein save
+        const mediaDir = path.join(MEDIA, cat, id);
+        mkdir(mediaDir);
+        const keep = new Set();
+        for (let i = 0; i < imgs.length; i++) {
+          const base = String(i + 1).padStart(2, '0');
+          const r = await makeImage(path.join(src, imgs[i]), mediaDir, base, `/media/${cat}/${id}`);
+          r.names.forEach(n => keep.add(n));
+          images.push({ t: r.t, f: r.f, w: r.w, h: r.h });
+        }
+        prune(mediaDir, keep);
+      } else {
+        // info.txt "image:" lines: direct hotlink, koi local copy/optimize nahi
+        for (const url of externalUrls) {
+          try { images.push(await measureExternal(url)); }
+          catch (e) { console.warn(`[!] "${cat}/${folder}": "${url}" load nahi hui -> ${e.message}`); }
+        }
+        if (!images.length) { console.warn(`[!] Skip: "${cat}/${folder}" ki koi "image:" URL load nahi hui`); continue; }
+      }
 
       // Downloads (premium ki files kabhi public folder mein copy nahi hoti)
       let download = info.download || '';

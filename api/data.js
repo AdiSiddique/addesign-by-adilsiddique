@@ -14,10 +14,15 @@ module.exports = async (req, res) => {
   }
 
   if (mode === 'cat') {
-    if (!items.CATS[cat]) return res.status(404).json([]);
+    let targetCat = cat === 'magnific' ? 'freepik' : cat;
+    if (targetCat === 'all' || targetCat === 'designs') {
+      const [list, visible] = await Promise.all([items.listPublished(null, 200), items.getCategoryVisibility()]);
+      return res.status(200).json(list.filter(it => visible[it.cat]));
+    }
+    if (!items.CATS[targetCat]) return res.status(404).json([]);
     const visible = await items.getCategoryVisibility();
-    if (!visible[cat]) return res.status(200).json([]);
-    return res.status(200).json(await items.listPublished(cat, 1000));
+    if (!visible[targetCat]) return res.status(200).json([]);
+    return res.status(200).json(await items.listPublished(targetCat, 1000));
   }
 
   if (mode === 'item') {

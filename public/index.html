@@ -30,61 +30,294 @@
 <header class="site-header" id="site-header"></header>
 
 <main>
-<section class="hero">
-  <div class="hero-bg" aria-hidden="true">
-    <div class="grid-bg"></div><i class="glow g1"></i><i class="glow g2"></i>
-    <div class="bigword">ADDESIGN</div>
+<section class="hero" id="hero-section">
+  <!-- Atmospheric Glows -->
+  <div class="hero-ambient" aria-hidden="true">
+    <div class="ambient-glow-center"></div>
+    <div class="ambient-glow-bottom"></div>
   </div>
-  <div class="wrap hero-topbar">
-  <div class="hero-tag">
-    <span class="tag-red">GRAPHIC DESIGNER</span>
-    <span class="tag-white">STOCK ASSET CREATOR</span>
+
+  <!-- Background Big Word: ADDESIGN with Laser Outline Draw -->
+  <div class="hero-word-wrap" id="hero-word-wrap" aria-hidden="true">
+    <svg viewBox="0 0 640 170" class="portfolio-word-svg" preserveAspectRatio="xMidYMid meet" aria-label="ADDESIGN">
+      <defs>
+        <linearGradient id="portGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#ff3646" />
+          <stop offset="50%" stop-color="#d71727" />
+          <stop offset="100%" stop-color="#780812" />
+        </linearGradient>
+        <linearGradient id="portLaser" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#ffffff" />
+          <stop offset="60%" stop-color="#ff99aa" />
+          <stop offset="100%" stop-color="#ff2244" />
+        </linearGradient>
+        <filter id="portGlow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="5" result="blur" />
+          <feMerge>
+            <feMergeNode in="blur" />
+            <feMergeNode in="blur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+      </defs>
+      <g class="port-char port-char-0" data-index="0" data-char="A">
+        <path class="port-fill" d="M32.70 160L2.64 160L17.58 5.31L70.05 5.31L84.73 160L55.46 160L53.26 135.04L34.63 135.04L32.70 160M42.71 31.68L36.83 110.34L50.89 110.34L44.12 31.68" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M32.70 160L2.64 160L17.58 5.31L70.05 5.31L84.73 160L55.46 160L53.26 135.04L34.63 135.04L32.70 160M42.71 31.68L36.83 110.34L50.89 110.34L44.12 31.68" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M32.70 160L2.64 160L17.58 5.31L70.05 5.31L84.73 160L55.46 160L53.26 135.04L34.63 135.04L32.70 160M42.71 31.68L36.83 110.34L50.89 110.34L44.12 31.68" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-1" data-index="1" data-char="D">
+        <path class="port-fill" d="M135.70 160L94.22 160L94.22 5.31L136.76 5.31Q153.46 5.31 161.89 14.58Q170.33 23.86 170.33 41.70L170.33 114.12Q170.33 136.09 162.64 148.05Q154.95 160 135.70 160M125.33 32.38L125.33 132.67L130.69 132.67Q139.22 132.67 139.22 124.40L139.22 44.60Q139.22 36.87 137.15 34.62Q135.09 32.38 128.76 32.38" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M135.70 160L94.22 160L94.22 5.31L136.76 5.31Q153.46 5.31 161.89 14.58Q170.33 23.86 170.33 41.70L170.33 114.12Q170.33 136.09 162.64 148.05Q154.95 160 135.70 160M125.33 32.38L125.33 132.67L130.69 132.67Q139.22 132.67 139.22 124.40L139.22 44.60Q139.22 36.87 137.15 34.62Q135.09 32.38 128.76 32.38" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M135.70 160L94.22 160L94.22 5.31L136.76 5.31Q153.46 5.31 161.89 14.58Q170.33 23.86 170.33 41.70L170.33 114.12Q170.33 136.09 162.64 148.05Q154.95 160 135.70 160M125.33 32.38L125.33 132.67L130.69 132.67Q139.22 132.67 139.22 124.40L139.22 44.60Q139.22 36.87 137.15 34.62Q135.09 32.38 128.76 32.38" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-2" data-index="2" data-char="D">
+        <path class="port-fill" d="M224.47 160L182.99 160L182.99 5.31L225.53 5.31Q242.23 5.31 250.66 14.58Q259.10 23.86 259.10 41.70L259.10 114.12Q259.10 136.09 251.41 148.05Q243.72 160 224.47 160M214.10 32.38L214.10 132.67L219.46 132.67Q227.99 132.67 227.99 124.40L227.99 44.60Q227.99 36.87 225.92 34.62Q223.86 32.38 217.53 32.38" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M224.47 160L182.99 160L182.99 5.31L225.53 5.31Q242.23 5.31 250.66 14.58Q259.10 23.86 259.10 41.70L259.10 114.12Q259.10 136.09 251.41 148.05Q243.72 160 224.47 160M214.10 32.38L214.10 132.67L219.46 132.67Q227.99 132.67 227.99 124.40L227.99 44.60Q227.99 36.87 225.92 34.62Q223.86 32.38 217.53 32.38" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M224.47 160L182.99 160L182.99 5.31L225.53 5.31Q242.23 5.31 250.66 14.58Q259.10 23.86 259.10 41.70L259.10 114.12Q259.10 136.09 251.41 148.05Q243.72 160 224.47 160M214.10 32.38L214.10 132.67L219.46 132.67Q227.99 132.67 227.99 124.40L227.99 44.60Q227.99 36.87 225.92 34.62Q223.86 32.38 217.53 32.38" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-3" data-index="3" data-char="E">
+        <path class="port-fill" d="M335.65 160L271.76 160L271.76 5.31L333.63 5.31L333.63 35.20L303.22 35.20L303.22 65.34L332.40 65.34L332.40 94.43L303.22 94.43L303.22 129.85L335.65 129.85" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M335.65 160L271.76 160L271.76 5.31L333.63 5.31L333.63 35.20L303.22 35.20L303.22 65.34L332.40 65.34L332.40 94.43L303.22 94.43L303.22 129.85L335.65 129.85" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M335.65 160L271.76 160L271.76 5.31L333.63 5.31L333.63 35.20L303.22 35.20L303.22 65.34L332.40 65.34L332.40 94.43L303.22 94.43L303.22 129.85L335.65 129.85" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-4" data-index="4" data-char="S">
+        <path class="port-fill" d="M382.59 161.41Q361.41 161.41 352.05 150.86Q342.69 140.31 342.69 117.29L342.69 102.17L373.27 102.17L373.27 121.50Q373.27 126.87 374.90 129.90Q376.52 132.93 380.57 132.93Q384.79 132.93 386.41 130.47Q388.04 128.01 388.04 122.38Q388.04 115.26 386.63 110.47Q385.22 105.68 381.75 101.33Q378.28 96.98 372.13 91.18L358.24 78Q342.69 63.32 342.69 44.42Q342.69 24.65 351.87 14.28Q361.05 3.91 378.46 3.91Q399.73 3.91 408.65 15.24Q417.57 26.58 417.57 49.70L386.10 49.70L386.10 39.06Q386.10 35.90 384.30 34.14Q382.50 32.38 379.42 32.38Q375.73 32.38 374.02 34.45Q372.30 36.51 372.30 39.77Q372.30 43.02 374.06 46.80Q375.82 50.58 381.01 55.50L398.85 72.64Q404.21 77.73 408.69 83.40Q413.17 89.07 415.90 96.59Q418.62 104.10 418.62 114.91Q418.62 136.71 410.58 149.06Q402.54 161.41 382.59 161.41" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M382.59 161.41Q361.41 161.41 352.05 150.86Q342.69 140.31 342.69 117.29L342.69 102.17L373.27 102.17L373.27 121.50Q373.27 126.87 374.90 129.90Q376.52 132.93 380.57 132.93Q384.79 132.93 386.41 130.47Q388.04 128.01 388.04 122.38Q388.04 115.26 386.63 110.47Q385.22 105.68 381.75 101.33Q378.28 96.98 372.13 91.18L358.24 78Q342.69 63.32 342.69 44.42Q342.69 24.65 351.87 14.28Q361.05 3.91 378.46 3.91Q399.73 3.91 408.65 15.24Q417.57 26.58 417.57 49.70L386.10 49.70L386.10 39.06Q386.10 35.90 384.30 34.14Q382.50 32.38 379.42 32.38Q375.73 32.38 374.02 34.45Q372.30 36.51 372.30 39.77Q372.30 43.02 374.06 46.80Q375.82 50.58 381.01 55.50L398.85 72.64Q404.21 77.73 408.69 83.40Q413.17 89.07 415.90 96.59Q418.62 104.10 418.62 114.91Q418.62 136.71 410.58 149.06Q402.54 161.41 382.59 161.41" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M382.59 161.41Q361.41 161.41 352.05 150.86Q342.69 140.31 342.69 117.29L342.69 102.17L373.27 102.17L373.27 121.50Q373.27 126.87 374.90 129.90Q376.52 132.93 380.57 132.93Q384.79 132.93 386.41 130.47Q388.04 128.01 388.04 122.38Q388.04 115.26 386.63 110.47Q385.22 105.68 381.75 101.33Q378.28 96.98 372.13 91.18L358.24 78Q342.69 63.32 342.69 44.42Q342.69 24.65 351.87 14.28Q361.05 3.91 378.46 3.91Q399.73 3.91 408.65 15.24Q417.57 26.58 417.57 49.70L386.10 49.70L386.10 39.06Q386.10 35.90 384.30 34.14Q382.50 32.38 379.42 32.38Q375.73 32.38 374.02 34.45Q372.30 36.51 372.30 39.77Q372.30 43.02 374.06 46.80Q375.82 50.58 381.01 55.50L398.85 72.64Q404.21 77.73 408.69 83.40Q413.17 89.07 415.90 96.59Q418.62 104.10 418.62 114.91Q418.62 136.71 410.58 149.06Q402.54 161.41 382.59 161.41" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-5" data-index="5" data-char="I">
+        <path class="port-fill" d="M457.38 160L427.50 160L427.50 5.31L457.38 5.31" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M457.38 160L427.50 160L427.50 5.31L457.38 5.31" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M457.38 160L427.50 160L427.50 5.31L457.38 5.31" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-6" data-index="6" data-char="G">
+        <path class="port-fill" d="M501.59 161.41Q468.46 161.41 468.46 113.95L468.46 47.24Q468.46 3.91 506.43 3.91Q522.07 3.91 530.42 10.19Q538.77 16.47 541.93 28.52Q545.10 40.56 545.10 57.87L514.86 57.87L514.86 44.16Q514.86 39.15 513.50 35.77Q512.14 32.38 507.83 32.38Q502.47 32.38 500.76 35.99Q499.04 39.59 499.04 43.90L499.04 118.87Q499.04 125.11 500.67 129.02Q502.29 132.93 507.04 132.93Q511.96 132.93 513.59 129.02Q515.21 125.11 515.21 118.69L515.21 96.63L506.95 96.63L506.95 69.91L544.75 69.91L544.75 160L532.35 160L527.08 146.99Q518.99 161.41 501.59 161.41" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M501.59 161.41Q468.46 161.41 468.46 113.95L468.46 47.24Q468.46 3.91 506.43 3.91Q522.07 3.91 530.42 10.19Q538.77 16.47 541.93 28.52Q545.10 40.56 545.10 57.87L514.86 57.87L514.86 44.16Q514.86 39.15 513.50 35.77Q512.14 32.38 507.83 32.38Q502.47 32.38 500.76 35.99Q499.04 39.59 499.04 43.90L499.04 118.87Q499.04 125.11 500.67 129.02Q502.29 132.93 507.04 132.93Q511.96 132.93 513.59 129.02Q515.21 125.11 515.21 118.69L515.21 96.63L506.95 96.63L506.95 69.91L544.75 69.91L544.75 160L532.35 160L527.08 146.99Q518.99 161.41 501.59 161.41" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M501.59 161.41Q468.46 161.41 468.46 113.95L468.46 47.24Q468.46 3.91 506.43 3.91Q522.07 3.91 530.42 10.19Q538.77 16.47 541.93 28.52Q545.10 40.56 545.10 57.87L514.86 57.87L514.86 44.16Q514.86 39.15 513.50 35.77Q512.14 32.38 507.83 32.38Q502.47 32.38 500.76 35.99Q499.04 39.59 499.04 43.90L499.04 118.87Q499.04 125.11 500.67 129.02Q502.29 132.93 507.04 132.93Q511.96 132.93 513.59 129.02Q515.21 125.11 515.21 118.69L515.21 96.63L506.95 96.63L506.95 69.91L544.75 69.91L544.75 160L532.35 160L527.08 146.99Q518.99 161.41 501.59 161.41" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+      <g class="port-char port-char-7" data-index="7" data-char="N">
+        <path class="port-fill" d="M587.20 160L556.96 160L556.96 5.31L588.78 5.31L603.02 79.40L603.02 5.31L632.90 5.31L632.90 160L602.67 160L587.20 82.66" fill="url(#portGrad)" />
+        <path class="port-stroke-glow" d="M587.20 160L556.96 160L556.96 5.31L588.78 5.31L603.02 79.40L603.02 5.31L632.90 5.31L632.90 160L602.67 160L587.20 82.66" fill="none" stroke="#ff2244" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+        <path class="port-stroke-core" d="M587.20 160L556.96 160L556.96 5.31L588.78 5.31L603.02 79.40L603.02 5.31L632.90 5.31L632.90 160L602.67 160L587.20 82.66" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" pathLength="1000" />
+      </g>
+    </svg>
   </div>
-  <div class="hero-avail">
-    <span>AVAILABLE FOR PROJECTS</span>
-    <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 0c.6 5.6 2.6 7.6 8 8-5.4.4-7.4 2.4-8 8-.6-5.6-2.6-7.6-8-8 5.4-.4 7.4-2.4 8-8Z" fill="var(--red2)"/></svg>
+
+  <!-- Center Subject (Adil Siddique Cutout) -->
+  <div class="hero-subject-wrap" id="hero-subject-wrap">
+    <div class="hero-subject-img-wrap" id="hero-subject-img-wrap">
+      <img src="/assets/adil-siddique.webp" alt="Adil Siddique, graphic designer" class="hero-subject-img" width="551" height="586" fetchpriority="high">
+    </div>
   </div>
-</div>
-<!--   <div class="wrap hero-grid">
- -->    <div class="hero-left">
-      <p class="hello">Hello, I’m</p>
-      <h1 class="name"><span><i>Adil</i></span><span><i>Siddique</i></span></h1>
-      <p class="role">GRAPHIC DESIGNER &amp; STOCK ASSET CREATOR</p>
-      <p class="tagline" data-tagline>Daily designs. Real prompts. Real income.</p>
-      <p class="desc">5+ years of experience and 1000+ clients served. I publish new files on Adobe Stock, Magnific (Freepik) and Shutterstock every day, and share the prompts behind my illustrations.</p>
-      <div class="cta">
-        <a class="btn red" href="#latest">See latest uploads</a>
-        <a class="btn ghost" href="/illustrations">Get the prompts</a>
+
+  <div class="wrap hero-wrap">
+    <!-- Top Header Bar -->
+    <div class="hero-topbar">
+      <div class="hero-tag" id="hero-tag">
+        <span class="tag-red">GRAPHIC DESIGNER</span>
+        <span class="tag-white">STOCK ASSET CREATOR</span>
       </div>
-      <p class="live-line"><span class="live"></span> NEW FILES UPLOADED DAILY</p>
+      <div class="hero-avail" id="hero-avail">
+        <span>AVAILABLE FOR FREELANCE</span>
+        <svg class="sparkle-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path d="M12 0c.6 5.6 2.6 7.6 8 8-5.4.4-7.4 2.4-8 8-.6-5.6-2.6-7.6-8-8 5.4-.4 7.4-2.4 8-8Z"/>
+        </svg>
+      </div>
     </div>
-    
-    <div class="hero-photo">
-      <div class="photo-ring" aria-hidden="true">
-      <span class="chip c1">Adobe Stock</span>
-      <span class="chip c2">Magnific</span>
-      <span class="chip c3">Shutterstock</span>
-      <img src="/assets/adil-siddique.webp" width="551" height="586" alt="Adil Siddique, graphic designer" fetchpriority="high">
-    </div></div>
-    <div class="hero-stats">
-      <div class="hstat"><b data-count="5" data-suffix="+">5+</b><span>YEARS EXPERIENCE</span></div>
-      <div class="hstat"><b data-count="1000" data-suffix="+">1000+</b><span>CLIENTS SERVED</span></div>
-      <div class="hstat"><b data-count="4" data-suffix="+">4+</b><span>STOCK PLATFORMS</span></div>
+
+    <!-- Hero Main Grid -->
+    <div class="hero-grid">
+      <!-- Left Column -->
+      <div class="hero-left">
+        <p class="hello" id="hero-hello">Hello, I’m</p>
+        <h1 class="name" id="hero-name" aria-label="Adil Siddique">
+          <span class="name-line" id="name-line-1">
+            <span class="char" style="--ci:0">A</span><span class="char" style="--ci:1">D</span><span class="char" style="--ci:2">I</span><span class="char" style="--ci:3">L</span>
+          </span>
+          <span class="name-line" id="name-line-2">
+            <span class="char" style="--ci:4">S</span><span class="char" style="--ci:5">I</span><span class="char" style="--ci:6">D</span><span class="char" style="--ci:7">D</span><span class="char" style="--ci:8">I</span><span class="char" style="--ci:9">Q</span><span class="char" style="--ci:10">U</span><span class="char" style="--ci:11">E</span>
+          </span>
+        </h1>
+        <p class="role" id="hero-role">GRAPHIC DESIGNER</p>
+        <p class="desc" id="hero-desc">
+          Creative Graphic Designer &amp; Stock Asset Creator specializing in vector illustrations, Adobe Stock, Freepik and Shutterstock assets, with a strong focus on storytelling, clean editing, and engaging visual content.
+        </p>
+        <div class="cta" id="hero-cta">
+          <a class="btn red" href="#categories">Explore Design Categories</a>
+          <a class="btn ghost" href="/illustrations">Get the prompts</a>
+        </div>
+      </div>
+
+      <!-- Center Spacer for Subject Placement -->
+      <div class="hero-center-spacer" aria-hidden="true"></div>
+
+      <!-- Right Column: Idea Badge + Stats -->
+      <div class="hero-right">
+        <!-- Circular Badge -->
+        <div class="hero-badge-wrap" id="hero-badge">
+          <div class="hero-badge-circle">
+            <svg class="hero-badge-star" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 0c.6 5.6 2.6 7.6 8 8-5.4.4-7.4 2.4-8 8-.6-5.6-2.6-7.6-8-8 5.4-.4 7.4-2.4 8-8Z"/>
+            </svg>
+          </div>
+          <p class="hero-badge-text">
+            Turning ideas<br>into powerful<br>visual experiences
+          </p>
+        </div>
+
+        <!-- Stats Counter Group -->
+        <div class="hero-stats-group" id="hero-stats">
+          <div class="stat-row" id="stat-row-1">
+            <span class="stat-num" data-target="5" data-suffix="+">5+</span>
+            <span class="stat-label">YEARS<br>EXPERIENCE</span>
+          </div>
+          <div class="stat-divider" id="stat-div-1"></div>
+          <div class="stat-row" id="stat-row-2">
+            <span class="stat-num" data-target="1000" data-format="1K+" data-suffix="+">1K+</span>
+            <span class="stat-label">CLIENTS<br>SERVED</span>
+          </div>
+          <div class="stat-divider" id="stat-div-2"></div>
+          <div class="stat-row" id="stat-row-3">
+            <span class="stat-num" data-target="50" data-suffix="+">50+</span>
+            <span class="stat-label">HAPPY<br>CLIENTS</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
+
+  <!-- Replay Button -->
+  <button class="replay-pill" id="btn-replay" aria-label="Replay Intro Animation">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+      <path d="M3 3v5h5"/>
+    </svg>
+    <span>Replay Intro</span>
+  </button>
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
 
-<section class="section" id="latest">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><div class="eyebrow">Fresh from the studio</div><h2 class="h2">Latest uploads</h2></div>
-      <p class="sub">Everything I designed and uploaded recently, newest first. Filter by platform.</p>
+<section class="section categories-section" id="categories">
+  <div class="deck-scroll-track" id="deck-scroll-track">
+    <div class="deck-sticky-stage">
+      <div class="wrap deck-wrap">
+        <div class="deck-top-meta">
+          <div class="eyebrow">Portfolio Collections</div>
+          <h2 class="h2 deck-section-h2">Explore Design Categories</h2>
+        </div>
+
+        <!-- Dynamic Active Card Header (matches reference video) -->
+        <div class="deck-active-header" id="deck-active-header">
+          <div class="deck-active-eyebrow" id="deck-eyebrow">COMPLETE ARCHIVE</div>
+          <h3 class="deck-active-title" id="deck-title">All Designs</h3>
+          <p class="deck-active-desc" id="deck-desc">Browse the full collection across all platforms, styles and creative formats.</p>
+        </div>
+
+        <!-- Center 3D Stacked Card Deck + Right Dot Rail -->
+        <div class="deck-arena">
+          <div class="deck-stage" id="deck-stage">
+            <!-- 1. All Designs -->
+            <a class="deck-card is-active" href="/designs" data-index="0" data-cat="all"
+               data-eyebrow="COMPLETE ARCHIVE" data-title="All Designs"
+               data-desc="Browse the full collection across all platforms, styles and creative formats."
+               data-cta="Explore Archive" style="--card-accent:#e11d2e;--card-glow:rgba(225,29,46,0.42);">
+              <img src="/media/pinterest/spiral-vortex-art/01-405d91-t.webp" alt="All Designs Showcase" loading="eager">
+              <div class="deck-card-gloss" aria-hidden="true"></div>
+              <div class="deck-card-overlay">
+                <span class="deck-card-tag" data-count-tag="all">All Categories</span>
+                <span class="deck-card-open">Open Gallery &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 2. Illustrations -->
+            <a class="deck-card" href="/illustrations" data-index="1" data-cat="illustrations"
+               data-eyebrow="AI &amp; VECTOR ART" data-title="Illustrations"
+               data-desc="Character concepts, vibrant neon vector sets and master AI prompts."
+               data-cta="Explore Illustrations" style="--card-accent:#a855f7;--card-glow:rgba(168,85,247,0.42);">
+              <img src="/media/illustrations/sample-neon-tiger/01-02ed8c-t.webp" alt="Illustrations Showcase" loading="lazy">
+              <div class="deck-card-gloss" aria-hidden="true"></div>
+              <div class="deck-card-overlay">
+                <span class="deck-card-tag" data-count-tag="illustrations">Master Prompts</span>
+                <span class="deck-card-open">Open Gallery &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 3. Magnific (Freepik) -->
+            <a class="deck-card" href="/magnific" data-index="2" data-cat="freepik"
+               data-eyebrow="CURATED ASSETS" data-title="Magnific (Freepik)"
+               data-desc="Curated vector packs, geometric patterns and contributor assets."
+               data-cta="Explore Magnific" style="--card-accent:#0284c7;--card-glow:rgba(2,132,199,0.42);">
+              <img src="/media/freepik/sample-geometric-pack/01-4a7482-t.webp" alt="Magnific Freepik Showcase" loading="lazy">
+              <div class="deck-card-gloss" aria-hidden="true"></div>
+              <div class="deck-card-overlay">
+                <span class="deck-card-tag" data-count-tag="freepik">Vector Packs</span>
+                <span class="deck-card-open">Open Gallery &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 4. Adobe Stock -->
+            <a class="deck-card" href="/adobe-stock" data-index="3" data-cat="adobe-stock"
+               data-eyebrow="PREMIUM STOCK" data-title="Adobe Stock"
+               data-desc="Commercial abstract 3D waves, textured backgrounds and fluid motion."
+               data-cta="Explore Adobe Stock" style="--card-accent:#f43f5e;--card-glow:rgba(244,63,94,0.42);">
+              <img src="/media/adobe-stock/sample-abstract-waves/01-c0c233-t.webp" alt="Adobe Stock Showcase" loading="lazy">
+              <div class="deck-card-gloss" aria-hidden="true"></div>
+              <div class="deck-card-overlay">
+                <span class="deck-card-tag" data-count-tag="adobe-stock">Commercial 3D</span>
+                <span class="deck-card-open">Open Gallery &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 5. Shutterstock -->
+            <a class="deck-card" href="/shutterstock" data-index="4" data-cat="shutterstock"
+               data-eyebrow="MARKETPLACE COLLECTION" data-title="Shutterstock"
+               data-desc="High-impact editorial textures, dynamic color bursts and stock media."
+               data-cta="Explore Shutterstock" style="--card-accent:#ea580c;--card-glow:rgba(234,88,12,0.42);">
+              <img src="/media/shutterstock/gradient-abstract-flow/01-5fd105-t.webp" alt="Shutterstock Showcase" loading="lazy">
+              <div class="deck-card-gloss" aria-hidden="true"></div>
+              <div class="deck-card-overlay">
+                <span class="deck-card-tag" data-count-tag="shutterstock">Global Editorial</span>
+                <span class="deck-card-open">Open Gallery &rarr;</span>
+              </div>
+            </a>
+
+            <!-- 6. Pinterest -->
+            <a class="deck-card" href="/pinterest" data-index="5" data-cat="pinterest"
+               data-eyebrow="INSPIRATION &amp; TRENDS" data-title="Pinterest"
+               data-desc="Trending aesthetic pins, geometric spiral art and creative inspiration."
+               data-cta="Explore Pinterest" style="--card-accent:#e11d48;--card-glow:rgba(225,29,72,0.42);">
+              <img src="/media/pinterest/spiral-vortex-art/01-405d91-t.webp" alt="Pinterest Showcase" loading="lazy">
+              <div class="deck-card-gloss" aria-hidden="true"></div>
+              <div class="deck-card-overlay">
+                <span class="deck-card-tag" data-count-tag="pinterest">Aesthetic Viral</span>
+                <span class="deck-card-open">Open Gallery &rarr;</span>
+              </div>
+            </a>
+
+            <div class="deck-floor-shadow" aria-hidden="true"></div>
+          </div>
+
+          <!-- Vertical Dot Rail (matches reference video) -->
+          <div class="deck-dots" id="deck-dots" role="tablist" aria-label="Category stack navigation">
+            <button class="deck-dot is-active" data-index="0" aria-label="All Designs" type="button"></button>
+            <button class="deck-dot" data-index="1" aria-label="Illustrations" type="button"></button>
+            <button class="deck-dot" data-index="2" aria-label="Magnific (Freepik)" type="button"></button>
+            <button class="deck-dot" data-index="3" aria-label="Adobe Stock" type="button"></button>
+            <button class="deck-dot" data-index="4" aria-label="Shutterstock" type="button"></button>
+            <button class="deck-dot" data-index="5" aria-label="Pinterest" type="button"></button>
+          </div>
+        </div>
+
+        <!-- Bottom Action & Controls -->
+        <div class="deck-controls">
+          <button class="deck-nav-btn" id="deck-prev" type="button" aria-label="Previous category">&larr;</button>
+          <a class="btn red deck-cta-btn" id="deck-cta" href="/designs">Explore Archive &rarr;</a>
+          <button class="deck-nav-btn" id="deck-next" type="button" aria-label="Next category">&rarr;</button>
+        </div>
+        <div class="deck-scroll-hint" id="deck-scroll-hint">Scroll or click cards to cycle through platforms</div>
+      </div>
     </div>
-    <div class="tabs reveal" id="tabs" role="tablist"></div>
-    <div class="cards" id="latest-cards"></div>
-    <div class="more-row"><a class="btn ghost" id="latest-more" href="/illustrations">View all →</a></div>
   </div>
 </section>
 
