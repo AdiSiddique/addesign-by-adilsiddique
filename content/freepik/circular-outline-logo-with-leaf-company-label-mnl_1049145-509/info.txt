@@ -1,3 +1,4 @@
 title: Circular Outline Logo With Leaf Company Label Mnl
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/circular-outline-logo-with-leaf-company-label-mnl_1049145-509.jpg
+price: $1

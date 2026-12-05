@@ -1,3 +1,4 @@
 title: Santa Claus Carrying Large Gift Sack With Christmas Presents
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/santa-claus-carrying-large-gift-sack-with-christmas-presents_1049145-679.jpg
+price: $1

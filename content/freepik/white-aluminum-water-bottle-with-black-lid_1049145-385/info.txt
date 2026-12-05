@@ -1,3 +1,4 @@
 title: White Aluminum Water Bottle With Black Lid
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/white-aluminum-water-bottle-with-black-lid_1049145-385.jpg
+price: $1

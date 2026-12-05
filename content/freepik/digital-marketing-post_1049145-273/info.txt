@@ -1,3 +1,4 @@
 title: Digital Marketing Post
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/digital-marketing-post_1049145-273.jpg
+price: $1

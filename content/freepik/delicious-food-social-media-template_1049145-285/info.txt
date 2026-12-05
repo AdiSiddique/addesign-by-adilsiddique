@@ -1,3 +1,4 @@
 title: Delicious Food Social Media Template
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/delicious-food-social-media-template_1049145-285.jpg
+price: $1

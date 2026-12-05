@@ -1,3 +1,4 @@
 title: Cyan Teal Geometric Mandala With Circular Frame
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/cyan-teal-geometric-mandala-with-circular-frame_1049145-730.jpg
+price: $1

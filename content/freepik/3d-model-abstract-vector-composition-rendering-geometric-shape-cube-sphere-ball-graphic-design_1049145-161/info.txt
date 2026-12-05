@@ -1,3 +1,4 @@
 title: 3D Model Abstract Vector Composition Rendering Geometric Shape Cube Sphere Ball Graphic Design
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/3d-model-abstract-vector-composition-rendering-geometric-shape-cube-sphere-ball-graphic-design_1049145-161.jpg
+price: $1

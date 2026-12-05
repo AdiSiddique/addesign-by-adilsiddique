@@ -1,3 +1,4 @@
 title: 3D Cartoon Gradient Halloween Icons Set
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/3d-cartoon-gradient-halloween-icons-set_1049145-558.jpg
+price: $1

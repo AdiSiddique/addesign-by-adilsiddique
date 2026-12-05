@@ -1,3 +1,4 @@
 title: Autumn Harvest Produce Woven Baskets White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-harvest-produce-woven-baskets-white-background_1049145-583.jpg
+price: $1

@@ -1,3 +1,4 @@
 title: Vector Gradient Dotted Background Design
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/vector-gradient-dotted-background-design_1049145-216.jpg
+price: $1

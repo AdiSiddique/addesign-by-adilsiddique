@@ -1,3 +1,4 @@
 title: Assorted Pumpkins Gourds Apples Woven Baskets Autumn Harvest
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/assorted-pumpkins-gourds-apples-woven-baskets-autumn-harvest_1049145-582.jpg
+price: $1

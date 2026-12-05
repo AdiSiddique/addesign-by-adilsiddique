@@ -61,7 +61,27 @@
   function itemUrl(it) { return '/' + it.cat + '/' + encodeURIComponent(it.id); }
 
   /* ---------- header / footer ---------- */
+  function renderPromoBanner() {
+    var el = $('#promo-banner');
+    if (!el) return;
+    var dismissed = false;
+    try { dismissed = localStorage.getItem('promo-1dollar-dismissed') === '1'; } catch (e) {}
+    if (dismissed) { el.hidden = true; return; }
+    el.innerHTML = '🎉 Limited time offer: every design on this site is just <b>$1</b> — ' +
+      '<a href="/designs">browse &amp; buy now</a>' +
+      '<button class="promo-close" id="promo-close" aria-label="Dismiss">&times;</button>';
+    el.hidden = false;
+    var closeBtn = $('#promo-close');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', function () {
+        el.hidden = true;
+        try { localStorage.setItem('promo-1dollar-dismissed', '1'); } catch (e) {}
+      });
+    }
+  }
+
   function renderChrome() {
+    renderPromoBanner();
     var cur = route().cat, page = document.body.dataset.page;
     var stock = [
       { id: 'freepik', label: 'Magnific (Freepik)', path: '/magnific' },
@@ -622,45 +642,6 @@
       grid.parentNode.insertBefore(subBar, grid);
     }
 
-    // Ensure Lightbox exists for image-only gallery viewing
-    var lb = $('#g-lightbox');
-    if (!lb) {
-      lb = document.createElement('div');
-      lb.className = 'lightbox';
-      lb.id = 'g-lightbox';
-      lb.hidden = true;
-      lb.innerHTML =
-        '<button class="lightbox-close" id="lb-close" aria-label="Close">&times;</button>' +
-        '<div class="lightbox-inner">' +
-        '  <img id="lb-img" src="" alt="">' +
-        '  <div class="lightbox-bar">' +
-        '    <button class="btn ghost sm" id="lb-prev" type="button">&larr; Prev</button>' +
-        '    <a class="btn red sm" id="lb-link" href="#">View Full Set &rarr;</a>' +
-        '    <button class="btn ghost sm" id="lb-next" type="button">Next &rarr;</button>' +
-        '  </div>' +
-        '</div>';
-      document.body.appendChild(lb);
-    }
-
-    var lbIndex = 0;
-    function openLightbox(idx) {
-      if (!filtered.length) return;
-      lbIndex = (idx + filtered.length) % filtered.length;
-      var entry = filtered[lbIndex];
-      $('#lb-img').src = entry.f || entry.t;
-      $('#lb-img').alt = entry.title || 'Design Preview';
-      var linkEl = $('#lb-link');
-      if (linkEl) {
-        linkEl.href = '/' + entry.cat + '/' + encodeURIComponent(entry.itemId);
-        linkEl.textContent = entry.hasPrompt ? 'View Prompt & Set →' : 'View Details →';
-      }
-      lb.hidden = false;
-    }
-    $('#lb-close').onclick = function () { lb.hidden = true; };
-    lb.addEventListener('click', function (e) { if (e.target === lb) lb.hidden = true; });
-    $('#lb-prev').onclick = function () { openLightbox(lbIndex - 1); };
-    $('#lb-next').onclick = function () { openLightbox(lbIndex + 1); };
-
     function imgCard(entry, idx) {
       return '<div class="img-only-card reveal" data-img-idx="' + idx + '" tabindex="0" role="button" aria-label="Preview ' + esc(entry.title) + '">' +
         '<img src="' + esc(entry.t) + '" alt="' + esc(entry.title) + '" loading="lazy" decoding="async">' +
@@ -692,7 +673,9 @@
     grid.addEventListener('click', function (e) {
       var cardEl = e.target.closest('.img-only-card');
       if (!cardEl) return;
-      openLightbox(parseInt(cardEl.dataset.imgIdx, 10) || 0);
+      var idx = parseInt(cardEl.dataset.imgIdx, 10) || 0;
+      var entry = filtered[idx];
+      if (entry) location.href = '/' + entry.cat + '/' + encodeURIComponent(entry.itemId);
     });
 
     function applyFilters() {
@@ -763,6 +746,14 @@
     }
   }
 
+  var PLATFORM_LABEL = {
+    'freepik': 'Magnific (Freepik)',
+    'adobe-stock': 'Adobe Stock',
+    'shutterstock': 'Shutterstock',
+    'pinterest': 'Pinterest',
+    'premium': 'store'
+  };
+
   function pageItem() {
     var r = route(), app = $('#app');
     if (!catById[r.cat] || !r.id) { showError(app, 'Item nahi mila.'); return; }
@@ -772,9 +763,10 @@
       var tags = '<span class="hot">' + esc(it.catName) + '</span><span>' + fmtDate(it.date) + '</span>' + (it.tag ? '<span>' + esc(it.tag) + '</span>' : '') +
         (it.price ? '<span class="hot">' + esc(it.price) + '</span>' : '');
       var actions = '';
-      if (it.buy) actions += '<a class="btn red" href="' + esc(it.buy) + '" target="_blank" rel="noopener">Buy now' + (it.price ? ' · ' + esc(it.price) : '') + '</a>';
+      var isGumroadBuy = /(^|\.)gumroad\.com$|^gum\.co$/i.test((it.buy || '').replace(/^https?:\/\//, '').split('/')[0]);
+      if (it.buy) actions += '<a class="btn red' + (isGumroadBuy ? ' gumroad-button' : '') + '" href="' + esc(it.buy) + '" target="_blank" rel="noopener">Buy now' + (it.price ? ' · ' + esc(it.price) : '') + '</a>';
       if (it.download && !isPremium) actions += '<a class="btn red" href="' + esc(it.download) + '" ' + (/^https?:/.test(it.download) ? 'target="_blank" rel="noopener"' : 'download') + '>Download file</a>';
-      if (it.link) actions += '<a class="btn ghost" href="' + esc(it.link) + '" target="_blank" rel="noopener">View on ' + (isPremium ? 'store' : 'marketplace') + ' ↗</a>';
+      if (it.link) actions += '<a class="btn ghost" href="' + esc(it.link) + '" target="_blank" rel="noopener">Buy on ' + esc(PLATFORM_LABEL[it.cat] || 'original platform') + ' ↗</a>';
 
       app.innerHTML =
         '<p class="crumb"><a href="/">Home</a> / <a href="/' + it.cat + '">' + esc(it.catName) + '</a> / ' + esc(it.title) + '</p>' +
@@ -787,9 +779,14 @@
         '<div class="cards" id="i-more"></div>';
       carousel($('#i-car'), it.images, it.title);
       bindPrompt(app, it); bindYT(app);
-      getJSON('/data/' + it.cat + '.json').then(function (list) {
+      getJSON('/data/' + (it.cat === 'magnific' ? 'freepik' : it.cat) + '.json').then(function (list) {
         var rest = list.filter(function (x) { return x.id !== it.id; }).slice(0, 4);
-        $('#i-more').innerHTML = rest.length ? rest.map(card).join('') : '<div class="empty">More coming soon.</div>'; observe();
+        var moreEl = $('#i-more');
+        if (moreEl) { moreEl.innerHTML = rest.length ? rest.map(card).join('') : '<div class="empty">More coming soon.</div>'; }
+        observe();
+      }).catch(function () {
+        var moreEl = $('#i-more');
+        if (moreEl) moreEl.innerHTML = '<div class="empty">More coming soon.</div>';
       });
     }).catch(function () { showError(app, LOCAL_HINT); });
   }

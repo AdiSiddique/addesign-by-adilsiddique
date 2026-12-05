@@ -1,3 +1,4 @@
 title: Premium Vector Cool Word Art Vector Typography
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/premium-vector-cool-word-art-vector-typography_1049145-76.jpg
+price: $1

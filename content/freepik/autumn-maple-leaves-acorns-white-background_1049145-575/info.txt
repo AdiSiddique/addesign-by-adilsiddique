@@ -1,3 +1,4 @@
 title: Autumn Maple Leaves Acorns White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-maple-leaves-acorns-white-background_1049145-575.jpg
+price: $1

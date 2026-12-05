@@ -1,3 +1,4 @@
 title: Restaurant Food Menu Menu Poster Social Media Design
 tag: Premium PSD
 image: https://img.magnific.com/premium-psd/restaurant-food-menu-menu-poster-social-media-design_1049145-342.jpg
+price: $1

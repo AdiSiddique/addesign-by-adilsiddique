@@ -1,3 +1,4 @@
 title: Three Maple Leaves Arranged White Surface
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/three-maple-leaves-arranged-white-surface_1049145-628.jpg
+price: $1

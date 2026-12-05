@@ -1,3 +1,4 @@
 title: Skeleton Hand Spider Light Blue Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/skeleton-hand-spider-light-blue-background_1049145-633.jpg
+price: $1

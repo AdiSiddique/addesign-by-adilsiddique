@@ -1,3 +1,4 @@
 title: White Metal Water Bottle With Black Cap Silver Carabiner Clip
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/white-metal-water-bottle-with-black-cap-silver-carabiner-clip_1049145-384.jpg
+price: $1

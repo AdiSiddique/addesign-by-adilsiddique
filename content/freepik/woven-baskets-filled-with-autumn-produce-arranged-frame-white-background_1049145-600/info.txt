@@ -1,3 +1,4 @@
 title: Woven Baskets Filled With Autumn Produce Arranged Frame White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/woven-baskets-filled-with-autumn-produce-arranged-frame-white-background_1049145-600.jpg
+price: $1

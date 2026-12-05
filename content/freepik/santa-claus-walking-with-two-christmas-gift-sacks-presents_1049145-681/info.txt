@@ -1,3 +1,4 @@
 title: Santa Claus Walking With Two Christmas Gift Sacks Presents
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/santa-claus-walking-with-two-christmas-gift-sacks-presents_1049145-681.jpg
+price: $1

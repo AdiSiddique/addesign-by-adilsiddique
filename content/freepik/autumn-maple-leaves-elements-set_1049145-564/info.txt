@@ -1,3 +1,4 @@
 title: Autumn Maple Leaves Elements Set
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-maple-leaves-elements-set_1049145-564.jpg
+price: $1

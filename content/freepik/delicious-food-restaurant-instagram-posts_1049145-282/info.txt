@@ -1,3 +1,4 @@
 title: Delicious Food Restaurant Instagram Posts
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/delicious-food-restaurant-instagram-posts_1049145-282.jpg
+price: $1

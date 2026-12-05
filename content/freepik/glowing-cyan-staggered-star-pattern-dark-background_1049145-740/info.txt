@@ -1,3 +1,4 @@
 title: Glowing Cyan Staggered Star Pattern Dark Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/glowing-cyan-staggered-star-pattern-dark-background_1049145-740.jpg
+price: $1

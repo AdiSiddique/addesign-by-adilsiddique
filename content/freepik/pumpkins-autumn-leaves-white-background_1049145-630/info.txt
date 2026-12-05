@@ -1,3 +1,4 @@
 title: Pumpkins Autumn Leaves White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/pumpkins-autumn-leaves-white-background_1049145-630.jpg
+price: $1

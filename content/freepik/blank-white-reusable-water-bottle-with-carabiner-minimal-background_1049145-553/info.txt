@@ -1,3 +1,4 @@
 title: Blank White Reusable Water Bottle With Carabiner Minimal Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/blank-white-reusable-water-bottle-with-carabiner-minimal-background_1049145-553.jpg
+price: $1

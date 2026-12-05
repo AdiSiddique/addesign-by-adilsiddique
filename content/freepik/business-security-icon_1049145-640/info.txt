@@ -1,3 +1,4 @@
 title: Business Security Icon
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/business-security-icon_1049145-640.jpg
+price: $1

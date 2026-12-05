@@ -1,3 +1,4 @@
 title: Santa Claus Pulling Large Gift Sack With Christmas Presents
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/santa-claus-pulling-large-gift-sack-with-christmas-presents_1049145-689.jpg
+price: $1

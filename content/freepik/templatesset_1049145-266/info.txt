@@ -1,3 +1,4 @@
 title: Templatesset
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/templatesset_1049145-266.jpg
+price: $1

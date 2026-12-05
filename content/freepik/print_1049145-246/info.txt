@@ -1,3 +1,4 @@
 title: Print
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/print_1049145-246.jpg
+price: $1

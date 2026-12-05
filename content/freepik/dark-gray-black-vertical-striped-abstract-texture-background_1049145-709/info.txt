@@ -1,3 +1,4 @@
 title: Dark Gray Black Vertical Striped Abstract Texture Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/dark-gray-black-vertical-striped-abstract-texture-background_1049145-709.jpg
+price: $1

@@ -1,3 +1,4 @@
 title: Autumn Pumpkins Leaves Elements Set
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-pumpkins-leaves-elements-set_1049145-567.jpg
+price: $1

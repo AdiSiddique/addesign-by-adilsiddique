@@ -1,3 +1,4 @@
 title: Photographic Red Orange Scattered Maple Leaves Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/photographic-red-orange-scattered-maple-leaves-background_1049145-589.jpg
+price: $1

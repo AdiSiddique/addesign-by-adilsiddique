@@ -1,3 +1,4 @@
 title: Autumn Maple Leaves Arranged Frame
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-maple-leaves-arranged-frame_1049145-594.jpg
+price: $1

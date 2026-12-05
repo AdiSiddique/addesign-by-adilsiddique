@@ -72,7 +72,16 @@ async function renderGallery(req, res, cat) {
   res.status(200).send(html);
 }
 
+const PLATFORM_LABEL = {
+  'freepik': 'Magnific (Freepik)',
+  'adobe-stock': 'Adobe Stock',
+  'shutterstock': 'Shutterstock',
+  'pinterest': 'Pinterest',
+  'premium': 'store'
+};
+
 async function renderItem(req, res, cat, id) {
+  if (cat === 'magnific') cat = 'freepik';
   if (!items.CATS[cat] || !id) { res.status(404).send('Not found'); return; }
 
   const visible = await items.getCategoryVisibility();
@@ -87,9 +96,10 @@ async function renderItem(req, res, cat, id) {
     (it.price ? '<span class="hot">' + esc(it.price) + '</span>' : '');
 
   let actions = '';
-  if (it.buy) actions += '<a class="btn red" href="' + esc(it.buy) + '" target="_blank" rel="noopener">Buy now' + (it.price ? ' &middot; ' + esc(it.price) : '') + '</a>';
+  const isGumroadBuy = /(^|\.)gumroad\.com$|^gum\.co$/i.test((it.buy || '').replace(/^https?:\/\//, '').split('/')[0]);
+  if (it.buy) actions += '<a class="btn red' + (isGumroadBuy ? ' gumroad-button' : '') + '" href="' + esc(it.buy) + '" target="_blank" rel="noopener">Buy now' + (it.price ? ' &middot; ' + esc(it.price) : '') + '</a>';
   if (it.download && !isPremium) actions += '<a class="btn red" href="' + esc(it.download) + '" ' + (/^https?:/.test(it.download) ? 'target="_blank" rel="noopener"' : 'download') + '>Download file</a>';
-  if (it.link) actions += '<a class="btn ghost" href="' + esc(it.link) + '" target="_blank" rel="noopener">View on ' + (isPremium ? 'store' : 'marketplace') + ' &#8599;</a>';
+  if (it.link) actions += '<a class="btn ghost" href="' + esc(it.link) + '" target="_blank" rel="noopener">Buy on ' + esc(PLATFORM_LABEL[it.cat] || 'original platform') + ' &#8599;</a>';
 
   const cover = it.images[0] ? it.images[0].f : null;
   const promptBlock = it.prompt

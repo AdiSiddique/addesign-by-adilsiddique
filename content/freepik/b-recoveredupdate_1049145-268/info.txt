@@ -1,3 +1,4 @@
 title: B Recoveredupdate
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/b-recoveredupdate_1049145-268.jpg
+price: $1

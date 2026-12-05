@@ -1,3 +1,4 @@
 title: Vector Cp Logo Design Template
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/vector-cp-logo-design-template_1049145-45.jpg
+price: $1

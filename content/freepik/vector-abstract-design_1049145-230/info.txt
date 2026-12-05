@@ -1,3 +1,4 @@
 title: Vector Abstract Design
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/vector-abstract-design_1049145-230.jpg
+price: $1

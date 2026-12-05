@@ -1,3 +1,4 @@
 title: Organized School Office Supplies Wooden Table
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/organized-school-office-supplies-wooden-table_1049145-550.jpg
+price: $1

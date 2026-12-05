@@ -1,3 +1,4 @@
 title: Ag Brand Logo
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/ag-brand-logo_1049145-4.jpg
+price: $1

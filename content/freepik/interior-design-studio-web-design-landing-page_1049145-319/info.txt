@@ -1,3 +1,4 @@
 title: Interior Design Studio Web Design Landing Page
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/interior-design-studio-web-design-landing-page_1049145-319.jpg
+price: $1

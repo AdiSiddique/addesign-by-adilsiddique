@@ -1,3 +1,4 @@
 title: Cozy Santa Claus Hugging Gift Sack Beside Wrapped Presents
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/cozy-santa-claus-hugging-gift-sack-beside-wrapped-presents_1049145-676.jpg
+price: $1

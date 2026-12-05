@@ -1,3 +1,4 @@
 title: 3D Box Metallic Material Surface Shiny Reflective
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/3d-box-metallic-material-surface-shiny-reflective_1049145-163.jpg
+price: $1

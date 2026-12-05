@@ -1,3 +1,4 @@
 title: Modern Black Security Camera
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/modern-black-security-camera_1049145-408.jpg
+price: $1

@@ -1,3 +1,4 @@
 title: Luxury Restaurant Menu Template With Elegant Black Gold Design
 tag: Premium PSD
 image: https://img.magnific.com/premium-psd/luxury-restaurant-menu-template-with-elegant-black-gold-design_1049145-362.jpg
+price: $1

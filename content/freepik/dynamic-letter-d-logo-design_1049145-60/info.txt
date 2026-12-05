@@ -1,3 +1,4 @@
 title: Dynamic Letter D Logo Design
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/dynamic-letter-d-logo-design_1049145-60.jpg
+price: $1

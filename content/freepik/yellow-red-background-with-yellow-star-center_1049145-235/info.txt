@@ -1,3 +1,4 @@
 title: Yellow Red Background With Yellow Star Center
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/yellow-red-background-with-yellow-star-center_1049145-235.jpg
+price: $1

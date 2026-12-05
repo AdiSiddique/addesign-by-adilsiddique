@@ -1,3 +1,4 @@
 title: Abstract Monochrome Infinity Loop
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/abstract-monochrome-infinity-loop_1049145-116.jpg
+price: $1

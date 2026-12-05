@@ -1,3 +1,4 @@
 title: Bookshelf With Binder Study Books Home Office
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/bookshelf-with-binder-study-books-home-office_1049145-551.jpg
+price: $1

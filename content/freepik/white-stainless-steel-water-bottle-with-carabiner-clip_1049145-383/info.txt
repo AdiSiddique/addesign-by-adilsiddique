@@ -1,3 +1,4 @@
 title: White Stainless Steel Water Bottle With Carabiner Clip
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/white-stainless-steel-water-bottle-with-carabiner-clip_1049145-383.jpg
+price: $1

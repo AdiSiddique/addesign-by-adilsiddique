@@ -1,3 +1,4 @@
 title: Cute Santa Claus Holding Gift Box Christmas Gift Bag
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/cute-santa-claus-holding-gift-box-christmas-gift-bag_1049145-692.jpg
+price: $1

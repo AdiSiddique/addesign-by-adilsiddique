@@ -1,3 +1,4 @@
 title: Wicker Basket With Pumpkins Wheat Stalks Isolated
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/wicker-basket-with-pumpkins-wheat-stalks-isolated_1049145-592.jpg
+price: $1

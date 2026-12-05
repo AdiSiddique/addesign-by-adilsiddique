@@ -1,3 +1,4 @@
 title: Autumn Maple Leaves Frame Photographic Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-maple-leaves-frame-photographic-background_1049145-611.jpg
+price: $1

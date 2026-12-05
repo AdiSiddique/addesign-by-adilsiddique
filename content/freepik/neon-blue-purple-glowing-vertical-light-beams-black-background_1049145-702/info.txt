@@ -1,3 +1,4 @@
 title: Neon Blue Purple Glowing Vertical Light Beams Black Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/neon-blue-purple-glowing-vertical-light-beams-black-background_1049145-702.jpg
+price: $1

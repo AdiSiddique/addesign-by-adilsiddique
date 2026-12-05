@@ -1,3 +1,4 @@
 title: Black Friday Sale Typography Banner With Ribbon Percentage Discount Badges White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/black-friday-sale-typography-banner-with-ribbon-percentage-discount-badges-white-background_1049145-716.jpg
+price: $1

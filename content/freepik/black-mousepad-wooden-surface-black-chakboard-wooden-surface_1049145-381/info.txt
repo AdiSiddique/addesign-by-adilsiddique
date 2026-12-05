@@ -1,3 +1,4 @@
 title: Black Mousepad Wooden Surface Black Chakboard Wooden Surface
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/black-mousepad-wooden-surface-black-chakboard-wooden-surface_1049145-381.jpg
+price: $1

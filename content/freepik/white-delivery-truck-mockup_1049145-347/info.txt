@@ -1,3 +1,4 @@
 title: White Delivery Truck Mockup
 tag: Premium PSD
 image: https://img.magnific.com/premium-psd/white-delivery-truck-mockup_1049145-347.jpg
+price: $1

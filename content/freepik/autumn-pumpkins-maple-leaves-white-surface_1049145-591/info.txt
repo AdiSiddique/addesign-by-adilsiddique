@@ -1,3 +1,4 @@
 title: Autumn Pumpkins Maple Leaves White Surface
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-pumpkins-maple-leaves-white-surface_1049145-591.jpg
+price: $1

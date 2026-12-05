@@ -1,3 +1,4 @@
 title: Santa Claus Picking Up Christmas Present Beside Gift Sack
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/santa-claus-picking-up-christmas-present-beside-gift-sack_1049145-678.jpg
+price: $1

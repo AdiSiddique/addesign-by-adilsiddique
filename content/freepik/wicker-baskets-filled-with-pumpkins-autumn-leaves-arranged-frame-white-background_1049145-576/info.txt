@@ -1,3 +1,4 @@
 title: Wicker Baskets Filled With Pumpkins Autumn Leaves Arranged Frame White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/wicker-baskets-filled-with-pumpkins-autumn-leaves-arranged-frame-white-background_1049145-576.jpg
+price: $1

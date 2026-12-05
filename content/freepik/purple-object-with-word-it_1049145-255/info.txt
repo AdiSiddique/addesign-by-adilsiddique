@@ -1,3 +1,4 @@
 title: Purple Object With Word It
 tag: Premium PSD
 image: https://img.magnific.com/premium-psd/purple-object-with-word-it_1049145-255.jpg
+price: $1

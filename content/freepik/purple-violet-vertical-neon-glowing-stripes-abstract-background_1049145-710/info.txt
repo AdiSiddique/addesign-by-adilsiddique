@@ -1,3 +1,4 @@
 title: Purple Violet Vertical Neon Glowing Stripes Abstract Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/purple-violet-vertical-neon-glowing-stripes-abstract-background_1049145-710.jpg
+price: $1

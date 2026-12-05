@@ -1,3 +1,4 @@
 title: Luxurious Living Room Interior With Ornate Details
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/luxurious-living-room-interior-with-ornate-details_1049145-463.jpg
+price: $1

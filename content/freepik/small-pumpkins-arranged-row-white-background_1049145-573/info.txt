@@ -1,3 +1,4 @@
 title: Small Pumpkins Arranged Row White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/small-pumpkins-arranged-row-white-background_1049145-573.jpg
+price: $1

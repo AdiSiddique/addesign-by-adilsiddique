@@ -18,10 +18,12 @@ const { put } = require('@vercel/blob');
 const { neon } = require('@neondatabase/serverless');
 
 const hasBlobAuth = process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN;
-if (!process.env.DATABASE_URL || !hasBlobAuth) {
-  console.error('DATABASE_URL and/or Blob credentials missing - run `vercel env pull .env.development.local` first');
+if (!process.env.DATABASE_URL) {
+  console.error('DATABASE_URL missing - run `vercel env pull .env.development.local` first');
   process.exit(1);
 }
+// Blob credentials are only required for items with local image files (uploadImage()).
+// Items whose info.txt uses "image: <url>" (direct hotlink) never touch Blob.
 const sql = neon(process.env.DATABASE_URL, { fullResults: true });
 
 const ROOT = __dirname + '/..';
@@ -44,6 +46,7 @@ function parseInfo(file) {
     if (!m) continue;
     const key = m[1].toLowerCase();
     if (key === 'prompt') { out.prompt = [m[2], ...lines.slice(i + 1)].join('\n').trim(); break; }
+    if (key === 'image') { (out.images || (out.images = [])).push(m[2].trim()); continue; }
     out[key] = m[2].trim();
   }
   return out;
@@ -62,6 +65,16 @@ async function uploadImage(srcPath, cat, id, base) {
   return { t: t.url, f: f.url, w: meta.width, h: meta.height };
 }
 
+async function measureExternal(url) {
+  // "image:" URLs are hotlinked as-is, never uploaded to Blob - just fetch once to
+  // get real width/height so the <img> doesn't cause layout shift.
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  const meta = await sharp(buf).metadata();
+  return { t: url, f: url, w: meta.width || null, h: meta.height || null };
+}
+
 async function main() {
   let migrated = 0, skipped = 0;
   for (const cat of CATS) {
@@ -76,13 +89,24 @@ async function main() {
       const src = path.join(catDir, folder);
       const files = fs.readdirSync(src).filter(f => fs.statSync(path.join(src, f)).isFile());
       const imgs = files.filter(f => IMG.test(f)).sort(natural);
-      if (!imgs.length) { console.warn(`[skip] ${cat}/${folder}: no images`); skipped++; continue; }
-
-      console.log(`[migrate] ${cat}/${folder} (${imgs.length} image${imgs.length === 1 ? '' : 's'})...`);
       const info = parseInfo(path.join(src, 'info.txt'));
+      const externalUrls = info.images || [];
+      if (!imgs.length && !externalUrls.length) { console.warn(`[skip] ${cat}/${folder}: no images`); skipped++; continue; }
+
       const images = [];
-      for (let i = 0; i < imgs.length; i++) {
-        images.push(await uploadImage(path.join(src, imgs[i]), cat, id, String(i + 1).padStart(2, '0')));
+      if (imgs.length) {
+        console.log(`[migrate] ${cat}/${folder} (${imgs.length} local image${imgs.length === 1 ? '' : 's'})...`);
+        if (!hasBlobAuth) { console.warn(`[skip] ${cat}/${folder}: local images but Blob credentials missing`); skipped++; continue; }
+        for (let i = 0; i < imgs.length; i++) {
+          images.push(await uploadImage(path.join(src, imgs[i]), cat, id, String(i + 1).padStart(2, '0')));
+        }
+      } else {
+        console.log(`[migrate] ${cat}/${folder} (${externalUrls.length} hotlinked URL${externalUrls.length === 1 ? '' : 's'})...`);
+        for (const url of externalUrls) {
+          try { images.push(await measureExternal(url)); }
+          catch (e) { console.warn(`  [!] ${url} -> ${e.message}`); }
+        }
+        if (!images.length) { console.warn(`[skip] ${cat}/${folder}: no hotlinked URL loaded`); skipped++; continue; }
       }
       const date = /^\d{4}-\d{2}-\d{2}$/.test(info.date || '') ? info.date : new Date().toISOString().slice(0, 10);
 

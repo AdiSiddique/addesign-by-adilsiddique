@@ -1,3 +1,4 @@
 title: Product Platform Presentation Background Mockup Template Purple Metal Structure With Purple Base
 tag: Premium PSD
 image: https://img.magnific.com/premium-psd/product-platform-presentation-background-mockup-template-purple-metal-structure-with-purple-base_1049145-254.jpg
+price: $1

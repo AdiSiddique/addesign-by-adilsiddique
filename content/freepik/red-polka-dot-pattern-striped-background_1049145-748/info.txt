@@ -1,3 +1,4 @@
 title: Red Polka Dot Pattern Striped Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/red-polka-dot-pattern-striped-background_1049145-748.jpg
+price: $1

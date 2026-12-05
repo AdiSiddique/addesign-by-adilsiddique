@@ -1,3 +1,4 @@
 title: Cute Santa Claus Peeking From Oversized Gift Sack
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/cute-santa-claus-peeking-from-oversized-gift-sack_1049145-686.jpg
+price: $1

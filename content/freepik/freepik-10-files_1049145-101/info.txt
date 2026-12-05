@@ -1,3 +1,4 @@
 title: Freepik 10 Files
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/freepik-10-files_1049145-101.jpg
+price: $1

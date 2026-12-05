@@ -1,3 +1,4 @@
 title: Young Boys With Cow Cattle Market
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/young-boys-with-cow-cattle-market_1049145-399.jpg
+price: $1

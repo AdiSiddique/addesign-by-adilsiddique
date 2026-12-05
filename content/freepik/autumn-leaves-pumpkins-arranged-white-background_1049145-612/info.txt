@@ -1,3 +1,4 @@
 title: Autumn Leaves Pumpkins Arranged White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-leaves-pumpkins-arranged-white-background_1049145-612.jpg
+price: $1

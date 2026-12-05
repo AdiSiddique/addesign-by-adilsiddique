@@ -1,3 +1,4 @@
 title: Delicious Ham Egg Sandwich Wooden Board
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/delicious-ham-egg-sandwich-wooden-board_1049145-421.jpg
+price: $1

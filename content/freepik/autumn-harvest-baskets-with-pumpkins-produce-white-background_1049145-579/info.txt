@@ -1,3 +1,4 @@
 title: Autumn Harvest Baskets With Pumpkins Produce White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-harvest-baskets-with-pumpkins-produce-white-background_1049145-579.jpg
+price: $1

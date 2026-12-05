@@ -1,3 +1,4 @@
 title: Professional E Logotype Template
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/professional-e-logotype-template_1049145-67.jpg
+price: $1

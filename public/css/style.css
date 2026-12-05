@@ -129,6 +129,11 @@ ul{list-style:none}
 .replay-pill:hover{background:var(--red);border-color:var(--red2);transform:translateY(-2px);box-shadow:0 12px 30px rgba(225,29,46,.5)}
 /* ---------- MARQUEE ---------- */
 .marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;border-bottom:1px solid #00000040}
+.promo-banner{position:sticky;top:0;z-index:60;background:var(--red);color:#fff;font-weight:700;font-size:14px;text-align:center;padding:10px 44px 10px 14px}
+.promo-banner a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.promo-banner .promo-close{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px;opacity:.8}
+.promo-banner .promo-close:hover{opacity:1}
+.promo-banner[hidden]{display:none}
 .marquee .track{display:inline-flex;animation:scroll 28s linear infinite}
 .marquee span{font-family:var(--d);font-size:22px;letter-spacing:.06em;text-transform:uppercase;padding:0 22px}
 .marquee span::after{content:"✦";margin-left:44px;opacity:.6}

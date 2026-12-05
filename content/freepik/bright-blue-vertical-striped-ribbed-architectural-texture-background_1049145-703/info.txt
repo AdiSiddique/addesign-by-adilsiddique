@@ -1,3 +1,4 @@
 title: Bright Blue Vertical Striped Ribbed Architectural Texture Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/bright-blue-vertical-striped-ribbed-architectural-texture-background_1049145-703.jpg
+price: $1

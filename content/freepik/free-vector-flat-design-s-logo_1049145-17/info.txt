@@ -1,3 +1,4 @@
 title: Free Vector Flat Design S Logo
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/free-vector-flat-design-s-logo_1049145-17.jpg
+price: $1

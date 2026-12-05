@@ -1,3 +1,4 @@
 title: Black White Repeating Circular Rosette Pattern
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/black-white-repeating-circular-rosette-pattern_1049145-738.jpg
+price: $1

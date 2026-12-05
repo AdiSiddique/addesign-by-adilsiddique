@@ -1,3 +1,4 @@
 title: Autumn Maple Leaf Wreath Isolated
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-maple-leaf-wreath-isolated_1049145-625.jpg
+price: $1

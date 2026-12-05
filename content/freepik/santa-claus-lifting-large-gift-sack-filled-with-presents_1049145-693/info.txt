@@ -1,3 +1,4 @@
 title: Santa Claus Lifting Large Gift Sack Filled With Presents
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/santa-claus-lifting-large-gift-sack-filled-with-presents_1049145-693.jpg
+price: $1

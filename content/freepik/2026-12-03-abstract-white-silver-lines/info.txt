@@ -1,3 +1,4 @@
 title: Abstract White Silver Vertical Glowing Lines
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/abstract-white-silver-vertical-glowing-lines_1049145-708.jpg
+price: $1

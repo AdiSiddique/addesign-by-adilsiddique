@@ -1,3 +1,4 @@
 title: Restaurant Menu Design With Food Drink Options
 tag: Premium PSD
 image: https://img.magnific.com/premium-psd/restaurant-menu-design-with-food-drink-options_1049145-352.jpg
+price: $1

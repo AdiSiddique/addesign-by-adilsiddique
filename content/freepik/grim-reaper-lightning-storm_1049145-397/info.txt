@@ -1,3 +1,4 @@
 title: Grim Reaper Lightning Storm
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/grim-reaper-lightning-storm_1049145-397.jpg
+price: $1

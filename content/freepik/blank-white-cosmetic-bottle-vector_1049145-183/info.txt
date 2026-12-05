@@ -1,3 +1,4 @@
 title: Blank White Cosmetic Bottle Vector
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/blank-white-cosmetic-bottle-vector_1049145-183.jpg
+price: $1

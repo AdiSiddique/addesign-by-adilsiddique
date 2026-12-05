@@ -1,3 +1,4 @@
 title: Crimson Red Micro Pattern Striped Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/crimson-red-micro-pattern-striped-background_1049145-746.jpg
+price: $1

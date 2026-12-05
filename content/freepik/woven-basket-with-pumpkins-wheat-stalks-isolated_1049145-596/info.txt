@@ -1,3 +1,4 @@
 title: Woven Basket With Pumpkins Wheat Stalks Isolated
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/woven-basket-with-pumpkins-wheat-stalks-isolated_1049145-596.jpg
+price: $1

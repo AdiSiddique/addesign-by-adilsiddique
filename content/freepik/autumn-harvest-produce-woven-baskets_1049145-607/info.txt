@@ -1,3 +1,4 @@
 title: Autumn Harvest Produce Woven Baskets
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-harvest-produce-woven-baskets_1049145-607.jpg
+price: $1

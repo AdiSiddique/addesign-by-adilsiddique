@@ -1,3 +1,4 @@
 title: Gray Starburst Rosette Dark Background
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/gray-starburst-rosette-dark-background_1049145-734.jpg
+price: $1

@@ -1,3 +1,4 @@
 title: Happy Santa Claus With Oversized Gift Sack Wrapped Presents
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/happy-santa-claus-with-oversized-gift-sack-wrapped-presents_1049145-684.jpg
+price: $1

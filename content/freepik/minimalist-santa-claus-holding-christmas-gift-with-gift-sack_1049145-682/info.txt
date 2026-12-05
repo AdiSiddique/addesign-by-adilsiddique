@@ -1,3 +1,4 @@
 title: Minimalist Santa Claus Holding Christmas Gift With Gift Sack
 tag: Premium Vector
 image: https://img.magnific.com/premium-vector/minimalist-santa-claus-holding-christmas-gift-with-gift-sack_1049145-682.jpg
+price: $1

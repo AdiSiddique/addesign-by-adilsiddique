@@ -1,3 +1,4 @@
 title: Autumn Leaves Border White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/autumn-leaves-border-white-background_1049145-623.jpg
+price: $1

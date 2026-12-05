@@ -1,3 +1,4 @@
 title: Airpods Charging Case
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/airpods-charging-case_1049145-406.jpg
+price: $1

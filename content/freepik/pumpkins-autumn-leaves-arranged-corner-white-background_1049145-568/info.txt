@@ -1,3 +1,4 @@
 title: Pumpkins Autumn Leaves Arranged Corner White Background
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/pumpkins-autumn-leaves-arranged-corner-white-background_1049145-568.jpg
+price: $1
