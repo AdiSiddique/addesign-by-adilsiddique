@@ -335,27 +335,9 @@
       hero.classList.add('anim-shimmer');
     }, totalDrawTime);
 
-    // Phase 2: Cutout Subject (Adil) slides up with Clip 1 intro animation
-    var heroVid = $('#hero-intro-video');
-    if (heroVid) {
-      if (reduce) {
-        heroVid.classList.add('is-hidden');
-      } else {
-        var markHeroVidReady = function () { heroVid.classList.add('is-ready'); };
-        if (heroVid.readyState >= 2) markHeroVidReady();
-        else heroVid.addEventListener('loadeddata', markHeroVidReady, { once: true });
-        try { heroVid.pause(); heroVid.currentTime = 0; } catch (e) {}
-      }
-    }
+    // Phase 2: Cutout Subject (Adil) slides up with red rim backlight
     heroTimeout(function () {
       hero.classList.add('anim-person');
-      if (heroVid && !reduce) {
-        try {
-          heroVid.currentTime = 0;
-          var p = heroVid.play();
-          if (p && p.catch) p.catch(function () {});
-        } catch (e) {}
-      }
     }, totalDrawTime + 100);
 
     // Phase 3: "Hello, I'm" cursive handwriting
