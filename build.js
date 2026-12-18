@@ -214,7 +214,10 @@ async function main() {
     meta[cat] = perCat[cat].length;
   }
   all.sort(byNew);
-  fs.writeFileSync(path.join(DATA, 'latest.json'), JSON.stringify(all.slice(0, 48)));
+  // No cap here: this file backs the "All Designs" gallery, which paginates
+  // client-side (24 at a time via "Load more"). Capping it here silently
+  // truncates the catalog as it grows - that's the bug we just fixed.
+  fs.writeFileSync(path.join(DATA, 'latest.json'), JSON.stringify(all));
   fs.writeFileSync(path.join(DATA, 'meta.json'), JSON.stringify({ counts: meta, total: all.length, built: new Date().toISOString() }));
 
   console.log('\nDone. Items per category:');
