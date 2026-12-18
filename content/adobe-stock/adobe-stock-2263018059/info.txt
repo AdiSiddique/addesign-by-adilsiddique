@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2263018059
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/63/01/80/1000_F_2263018059_kiESuwNs4MJjHexzIVxommNB8xYq7Zpa.jpg
+price: $1

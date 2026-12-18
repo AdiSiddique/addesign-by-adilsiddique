@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2240069219
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/40/06/92/1000_F_2240069219_nBmfoD9D4vJFgBQ8y5eAEYEh53ogzBvF.jpg
+price: $1

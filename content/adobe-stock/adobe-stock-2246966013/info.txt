@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2246966013
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/46/96/60/1000_F_2246966013_12zOBoPxJ81Gem1riFQHw1nEuEB12Slj.jpg
+price: $1

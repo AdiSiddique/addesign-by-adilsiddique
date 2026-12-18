@@ -2,3 +2,4 @@ title: Maple Leaves Elements Set
 tag: Premium Photo
 image: https://img.magnific.com/premium-photo/maple-leaves-elements-set_1049145-626.jpg
 price: $1
+buy: https://adibadshaa.gumroad.com/l/pckbx

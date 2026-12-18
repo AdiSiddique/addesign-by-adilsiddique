@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2262985374
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/62/98/53/1000_F_2262985374_B0s2Zz0ClJB2Yeyc96obYCpJCdhSmiyH.jpg
+price: $1

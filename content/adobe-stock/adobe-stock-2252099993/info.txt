@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2252099993
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/52/09/99/1000_F_2252099993_6mzrQvtOhjYfo1mYffmh08sqNc0ZJj65.jpg
+price: $1

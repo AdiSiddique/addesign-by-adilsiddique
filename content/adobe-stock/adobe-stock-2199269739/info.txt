@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2199269739
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/99/26/97/360_F_2199269739_XEXs3ForZDyXRFD882Yl3mTwlqHpd5rb.jpg
+price: $1

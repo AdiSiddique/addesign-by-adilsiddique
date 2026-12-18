@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2163434066
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/21/63/43/40/360_F_2163434066_dnYxBgHecKYEplSbF9x65PbMszV4kMJ5.jpg
+price: $1

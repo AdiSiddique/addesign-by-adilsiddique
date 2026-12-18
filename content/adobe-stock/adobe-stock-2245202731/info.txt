@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2245202731
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/45/20/27/1000_F_2245202731_hXxwwksSaCVYADLEPobeQSoT7WXZevhF.jpg
+price: $1

@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2189848791
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/89/84/87/360_F_2189848791_B3RGh0SVe7VZmQ5I2mRRF1wYoOPKLtd7.jpg
+price: $1

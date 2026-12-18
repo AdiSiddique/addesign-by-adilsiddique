@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2233402999
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/33/40/29/1000_F_2233402999_rUoqA9j30OlIQPuz2rIDlOQk4fV6wdeC.jpg
+price: $1

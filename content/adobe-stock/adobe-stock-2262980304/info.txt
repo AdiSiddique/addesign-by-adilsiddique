@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2262980304
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/62/98/03/1000_F_2262980304_OVNHsl2l8UJ9RPu4RqGahYXrA6Vtfe6g.jpg
+price: $1

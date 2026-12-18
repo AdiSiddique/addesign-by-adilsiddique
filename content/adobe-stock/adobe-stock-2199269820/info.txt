@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2199269820
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/21/99/26/98/360_F_2199269820_XhJTRERuR0qRJAdeI5dy0LcRCQ7E7XOL.jpg
+price: $1

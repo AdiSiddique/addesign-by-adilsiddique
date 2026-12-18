@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2240069228
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/40/06/92/1000_F_2240069228_NC4woCNzFgxKx65Dbx5oQjAQnFtjQ4Jp.jpg
+price: $1

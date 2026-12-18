@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2262979631
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/62/97/96/1000_F_2262979631_hSlkjd71PsZjSxORZJycUAxu3hiYG1TK.jpg
+price: $1

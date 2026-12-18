@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2252131394
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/52/13/13/1000_F_2252131394_Fqv9TttDaJEH6b0Lv8EqjYGHrZ7mQ75y.jpg
+price: $1

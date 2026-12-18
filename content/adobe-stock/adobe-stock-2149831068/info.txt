@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2149831068
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/21/49/83/10/360_F_2149831068_ryL2l58hkO0pYs75lfXXpxLLMH3KgkJ8.jpg
+price: $1

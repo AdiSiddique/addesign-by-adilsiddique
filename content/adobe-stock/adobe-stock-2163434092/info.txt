@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2163434092
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/21/63/43/40/360_F_2163434092_sPalESCBz5kJZAB80TaipMeuhalfTF9C.jpg
+price: $1

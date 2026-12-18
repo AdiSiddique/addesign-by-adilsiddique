@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2262983598
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/62/98/35/1000_F_2262983598_wy0zKLCxPZf1ZlReDO39wP22aD4YIfbQ.jpg
+price: $1

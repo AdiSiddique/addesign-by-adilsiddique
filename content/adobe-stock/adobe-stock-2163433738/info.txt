@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2163433738
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/63/43/37/360_F_2163433738_75SEtcSbp5oese0H6j5elwPfgMwObF8k.jpg
+price: $1

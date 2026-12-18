@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2262983623
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/62/98/36/1000_F_2262983623_6RJYl2VuW7HaUY5R2MC4ROFBcG9QlOnn.jpg
+price: $1

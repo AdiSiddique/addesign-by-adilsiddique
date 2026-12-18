@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2233402954
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/33/40/29/1000_F_2233402954_yDR5luLOmCjJaxYTuUK9YgVc4d98hiHM.jpg
+price: $1

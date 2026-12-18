@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2214332538
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/22/14/33/25/360_F_2214332538_dDY07hTv5gngNVRISNCsZUTjfX25srsB.jpg
+price: $1

@@ -22,6 +22,7 @@ const BLURB = {
   'shutterstock': 'My latest contributor files on Shutterstock.',
   'pinterest': 'Designs and ideas from my Pinterest boards.',
   'clients': 'Selected work delivered for clients.',
+  'scripts': 'Adobe Illustrator scripts & automation tools to speed up your design workflow.',
   'premium': 'Paid, extended-license assets with fully editable source files.'
 };
 
@@ -96,8 +97,7 @@ async function renderItem(req, res, cat, id) {
     (it.price ? '<span class="hot">' + esc(it.price) + '</span>' : '');
 
   let actions = '';
-  const isGumroadBuy = /(^|\.)gumroad\.com$|^gum\.co$/i.test((it.buy || '').replace(/^https?:\/\//, '').split('/')[0]);
-  if (it.buy) actions += '<a class="btn red' + (isGumroadBuy ? ' gumroad-button' : '') + '" href="' + esc(it.buy) + '" target="_blank" rel="noopener">Buy now' + (it.price ? ' &middot; ' + esc(it.price) : '') + '</a>';
+  if (it.buy) actions += '<a class="btn red" id="btn-buy-now" href="' + esc(it.buy) + '" target="_blank" rel="noopener">' + (it.price ? 'Buy ' + esc(it.price) : 'Buy now') + '</a>';
   if (it.download && !isPremium) actions += '<a class="btn red" href="' + esc(it.download) + '" ' + (/^https?:/.test(it.download) ? 'target="_blank" rel="noopener"' : 'download') + '>Download file</a>';
   if (it.link) actions += '<a class="btn ghost" href="' + esc(it.link) + '" target="_blank" rel="noopener">Buy on ' + esc(PLATFORM_LABEL[it.cat] || 'original platform') + ' &#8599;</a>';
 

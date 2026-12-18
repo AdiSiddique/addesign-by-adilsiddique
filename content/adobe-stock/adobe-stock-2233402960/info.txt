@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2233402960
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/33/40/29/1000_F_2233402960_hssk14whJvoZF1pGUp1wbPHbZg2YNes1.jpg
+price: $1

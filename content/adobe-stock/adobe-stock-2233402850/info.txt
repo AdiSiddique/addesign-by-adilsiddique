@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2233402850
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/33/40/28/1000_F_2233402850_VJGhfqeXrDUkhd5uw1R2yMCRSavhERd0.jpg
+price: $1

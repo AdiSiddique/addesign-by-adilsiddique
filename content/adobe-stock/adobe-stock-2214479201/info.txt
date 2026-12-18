@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2214479201
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/22/14/47/92/360_F_2214479201_CNR5epsWbTPTMyRAwNjpWzGAKmSt2PC5.jpg
+price: $1

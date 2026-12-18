@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2193573255
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/21/93/57/32/360_F_2193573255_ddAwYw2zI5bi6lUcQ1HVFZ28tqebPMIY.jpg
+price: $1

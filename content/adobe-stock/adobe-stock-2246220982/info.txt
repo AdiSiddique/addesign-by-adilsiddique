@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2246220982
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/46/22/09/1000_F_2246220982_Ty51HWSgtJ1jy9hEsUsISQCqSNIBmvG7.jpg
+price: $1

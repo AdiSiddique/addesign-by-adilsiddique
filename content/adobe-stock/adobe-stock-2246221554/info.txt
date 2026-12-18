@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2246221554
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/46/22/15/1000_F_2246221554_YRjuW8HXZjCz4bWSiC0SY4fENnb0eXAb.jpg
+price: $1

@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2230647628
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/30/64/76/1000_F_2230647628_6dUAHRbrVsV6ah2y0sSPRrrIuqhDlRmH.jpg
+price: $1

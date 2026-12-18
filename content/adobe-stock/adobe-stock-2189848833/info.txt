@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2189848833
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/21/89/84/88/360_F_2189848833_JqN5LDMVazJylRNYbjWaPWSSuAqk98uv.jpg
+price: $1

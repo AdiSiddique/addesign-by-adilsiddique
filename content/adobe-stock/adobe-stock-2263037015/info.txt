@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2263037015
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/63/03/70/1000_F_2263037015_4WJMRd6BXNtoJkIv600OydyF5YUAmh0w.jpg
+price: $1

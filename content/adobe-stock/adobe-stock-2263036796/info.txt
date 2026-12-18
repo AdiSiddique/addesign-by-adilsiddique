@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2263036796
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/63/03/67/1000_F_2263036796_HQYGCX3GRx368x2nYVpIxWJRfFuJIO9f.jpg
+price: $1

@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2263036947
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/63/03/69/1000_F_2263036947_ja8sB0C9knMGRnYTnteygNRH7feT8a3y.jpg
+price: $1

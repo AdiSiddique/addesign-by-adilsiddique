@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2262984293
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/62/98/42/1000_F_2262984293_TIZbyLDBhWFoA1OBvr0P1heGQfxLtdpy.jpg
+price: $1

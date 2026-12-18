@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2117945332
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/21/17/94/53/1000_F_2117945332_lRyDBnylcrpyg6kByNwB2aHhnKnmiYe4.jpg
+price: $1

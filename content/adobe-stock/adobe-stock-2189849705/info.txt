@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2189849705
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/89/84/97/360_F_2189849705_aRXeXaNXl5UtKBLclOBB2277sCy1LeYG.jpg
+price: $1

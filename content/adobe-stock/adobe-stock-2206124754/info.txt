@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2206124754
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/22/06/12/47/360_F_2206124754_fi37V1oAcvW6Hy3mRtiaKm0RrjpjQMHP.jpg
+price: $1

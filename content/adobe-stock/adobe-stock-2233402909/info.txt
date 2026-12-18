@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2233402909
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/33/40/29/1000_F_2233402909_sLncJcKrvfyCLjAilQdrWQYgQoyxVc1j.jpg
+price: $1

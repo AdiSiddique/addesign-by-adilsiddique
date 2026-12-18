@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2189848752
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/89/84/87/360_F_2189848752_EEbHkomFIdZj1kwe5JCC8hiP5mGdpEsc.jpg
+price: $1

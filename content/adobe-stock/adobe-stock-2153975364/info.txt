@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2153975364
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/21/53/97/53/1000_F_2153975364_Y0UoizCdJWAyDqszMvyrkvfrkNCsn5hW.jpg
+price: $1

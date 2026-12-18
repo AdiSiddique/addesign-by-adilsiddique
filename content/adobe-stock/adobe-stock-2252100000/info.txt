@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2252100000
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/52/10/00/1000_F_2252100000_GuBEuXEob3xFH6xMdHgH2QgO1Dqk1WAO.jpg
+price: $1

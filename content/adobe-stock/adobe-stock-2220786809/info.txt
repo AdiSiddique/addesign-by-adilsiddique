@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2220786809
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/22/20/78/68/360_F_2220786809_slISvc6Ms3yHZXXnqcQVr4OAJxxBGkpQ.jpg
+price: $1

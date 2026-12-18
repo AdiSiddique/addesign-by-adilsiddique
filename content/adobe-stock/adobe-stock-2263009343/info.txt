@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2263009343
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/63/00/93/1000_F_2263009343_KZHqEVqIEGXelSOnTTp6ghWtJc6dxUml.jpg
+price: $1

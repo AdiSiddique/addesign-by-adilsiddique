@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2254487044
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/54/48/70/1000_F_2254487044_B81AD6iLllSlhaQb4bi88JJJyvNFLkmi.jpg
+price: $1

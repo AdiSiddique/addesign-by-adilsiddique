@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2256957668
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/22/56/95/76/1000_F_2256957668_y1QI4Q6M08DZ8bxqWXGuU7fBnK22RB1I.jpg
+price: $1

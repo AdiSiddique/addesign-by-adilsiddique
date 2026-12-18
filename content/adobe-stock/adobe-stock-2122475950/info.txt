@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2122475950
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/21/22/47/59/1000_F_2122475950_HyzBQNW4BxsXkzwhuMKqKGoFV3zXn9tM.jpg
+price: $1

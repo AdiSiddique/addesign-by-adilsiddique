@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2263019122
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/63/01/91/1000_F_2263019122_52ZDOz2C5PruCpjX2QmksqcJRGEEhD42.jpg
+price: $1

@@ -1,0 +1,6 @@
+title: Calendar Maker for any Year | Adobe Illustrator Script
+date: 2026-12-07
+tag: Illustrator Script
+price: $2
+buy: https://adibadshaa.gumroad.com/l/yweozq
+desc: Calendar Maker for Adobe Illustrator (Version 3.3). Create a complete, professionally designed calendar in Adobe Illustrator in seconds — includes 47 ready-made design styles, 15 languages, public holidays for 57 countries, live preview, .jsx script, .eps templates, and video tutorial.

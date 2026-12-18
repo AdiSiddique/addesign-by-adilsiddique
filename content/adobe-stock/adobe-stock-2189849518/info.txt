@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2189849518
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/89/84/95/360_F_2189849518_GMeTdCipstcHnHBttPWKbaOHvK6sAWJt.jpg
+price: $1

@@ -28,7 +28,7 @@ const sql = neon(process.env.DATABASE_URL, { fullResults: true });
 
 const ROOT = __dirname + '/..';
 const CONTENT = path.join(ROOT, 'content');
-const CATS = ['illustrations', 'freepik', 'adobe-stock', 'shutterstock', 'pinterest', 'clients', 'premium'];
+const CATS = ['illustrations', 'freepik', 'adobe-stock', 'shutterstock', 'pinterest', 'clients', 'scripts', 'premium'];
 const IMG = /\.(jpe?g|png|webp)$/i;
 const THUMB_W = 640, FULL_W = 1600;
 

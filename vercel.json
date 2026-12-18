@@ -18,8 +18,8 @@
     { "source": "/designs/:id", "destination": "/api/page?mode=item&cat=all&id=:id" },
     { "source": "/magnific", "destination": "/api/page?mode=gallery&cat=freepik" },
     { "source": "/magnific/:id", "destination": "/api/page?mode=item&cat=freepik&id=:id" },
-    { "source": "/:cat(illustrations|freepik|adobe-stock|shutterstock|pinterest|clients|premium)", "destination": "/api/page?mode=gallery&cat=:cat" },
-    { "source": "/:cat(illustrations|freepik|adobe-stock|shutterstock|pinterest|clients|premium)/:id", "destination": "/api/page?mode=item&cat=:cat&id=:id" }
+    { "source": "/:cat(illustrations|freepik|adobe-stock|shutterstock|pinterest|clients|scripts|premium)", "destination": "/api/page?mode=gallery&cat=:cat" },
+    { "source": "/:cat(illustrations|freepik|adobe-stock|shutterstock|pinterest|clients|scripts|premium)/:id", "destination": "/api/page?mode=item&cat=:cat&id=:id" }
   ],
   "headers": [
     { "source": "/media/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }

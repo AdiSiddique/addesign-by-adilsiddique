@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2122476400
+tag: Premium Photo
+image: https://as1.ftcdn.net/v2/jpg/21/22/47/64/1000_F_2122476400_32swsrTBqnFtn4jagruCC9V3hnFVXd3h.jpg
+price: $1

@@ -23,6 +23,7 @@ window.SITE = {
     { id: 'shutterstock', label: 'Shutterstock', path: '/shutterstock', blurb: 'My latest contributor files on Shutterstock.' },
     { id: 'pinterest', label: 'Pinterest', path: '/pinterest', blurb: 'Designs and ideas from my Pinterest boards.' },
     { id: 'clients', label: 'Client Projects', path: '/clients', blurb: 'Selected work delivered for clients.' },
+    { id: 'scripts', label: 'Scripts', path: '/scripts', blurb: 'Adobe Illustrator scripts & automation tools to speed up your design workflow.' },
     { id: 'premium', label: 'Premium', path: '/premium', blurb: 'Paid, extended-license assets with fully editable source files.' }
   ]
 };

@@ -28,6 +28,7 @@ const CATS = {
   'shutterstock': 'Shutterstock',
   'pinterest': 'Pinterest',
   'clients': 'Client Projects',
+  'scripts': 'Scripts',
   'premium': 'Premium'
 };
 

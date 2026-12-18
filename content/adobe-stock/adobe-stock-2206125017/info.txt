@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2206125017
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/22/06/12/50/360_F_2206125017_1sIKLS70KiUCMbMye4O423cigZAux6ou.jpg
+price: $1

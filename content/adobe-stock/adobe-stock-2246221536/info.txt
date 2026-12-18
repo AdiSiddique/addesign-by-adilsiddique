@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2246221536
+tag: Premium Photo
+image: https://as2.ftcdn.net/v2/jpg/22/46/22/15/1000_F_2246221536_Gd3iZx7FAE0F0KSofXS2uDdEDMwuFM9K.jpg
+price: $1

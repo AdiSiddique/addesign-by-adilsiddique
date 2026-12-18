@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2189849148
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/89/84/91/360_F_2189849148_YvuDnLPax4xhymM87jK7ZazeKxlJOGek.jpg
+price: $1

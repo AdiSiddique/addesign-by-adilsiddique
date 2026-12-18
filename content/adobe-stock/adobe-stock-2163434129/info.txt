@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2163434129
+tag: Premium Photo
+image: https://t4.ftcdn.net/jpg/21/63/43/41/360_F_2163434129_66EiYcO1O5sB20YBxj8P9tK7qVzJsukb.jpg
+price: $1

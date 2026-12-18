@@ -1,0 +1,4 @@
+title: Adobe Stock Photo #2227030087
+tag: Premium Photo
+image: https://t3.ftcdn.net/jpg/22/27/03/00/360_F_2227030087_tXOpNHrRKIYCuKgxTqh64KFBmDWOnkWT.jpg
+price: $1
