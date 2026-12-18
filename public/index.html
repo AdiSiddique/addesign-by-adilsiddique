@@ -260,124 +260,81 @@
 </section>
 
 <section class="section categories-section" id="categories">
-  <div class="deck-scroll-track" id="deck-scroll-track">
-    <div class="deck-sticky-stage">
-      <div class="wrap deck-wrap">
-        <div class="deck-top-meta">
-          <div class="eyebrow">Portfolio Collections</div>
-          <h2 class="h2 deck-section-h2">Explore Design Categories</h2>
-        </div>
-
-        <!-- Dynamic Active Card Header (matches reference video) -->
-        <div class="deck-active-header" id="deck-active-header">
-          <div class="deck-active-eyebrow" id="deck-eyebrow">COMPLETE ARCHIVE</div>
-          <h3 class="deck-active-title" id="deck-title">All Designs</h3>
-          <p class="deck-active-desc" id="deck-desc">Browse the full collection across all platforms, styles and creative formats.</p>
-        </div>
-
-        <!-- Center 3D Stacked Card Deck + Right Dot Rail -->
-        <div class="deck-arena">
-          <div class="deck-stage" id="deck-stage">
-            <!-- 1. All Designs -->
-            <a class="deck-card is-active" href="/designs" data-index="0" data-cat="all"
-               data-eyebrow="COMPLETE ARCHIVE" data-title="All Designs"
-               data-desc="Browse the full collection across all platforms, styles and creative formats."
-               data-cta="Explore Archive" style="--card-accent:#e11d2e;--card-glow:rgba(225,29,46,0.42);">
-              <img src="/assets/category-thumbs/all.png" alt="All Designs Showcase" loading="eager">
-              <div class="deck-card-gloss" aria-hidden="true"></div>
-              <div class="deck-card-overlay">
-                <span class="deck-card-tag" data-count-tag="all">All Categories</span>
-                <span class="deck-card-open">Open Gallery &rarr;</span>
-              </div>
-            </a>
-
-            <!-- 2. Illustrations -->
-            <a class="deck-card" href="/illustrations" data-index="1" data-cat="illustrations"
-               data-eyebrow="AI &amp; VECTOR ART" data-title="Illustrations"
-               data-desc="Character concepts, vibrant neon vector sets and master AI prompts."
-               data-cta="Explore Illustrations" style="--card-accent:#a855f7;--card-glow:rgba(168,85,247,0.42);">
-              <img src="/assets/category-thumbs/illustrations.png" alt="Illustrations Showcase" loading="lazy">
-              <div class="deck-card-gloss" aria-hidden="true"></div>
-              <div class="deck-card-overlay">
-                <span class="deck-card-tag" data-count-tag="illustrations">Master Prompts</span>
-                <span class="deck-card-open">Open Gallery &rarr;</span>
-              </div>
-            </a>
-
-            <!-- 3. Magnific (Freepik) -->
-            <a class="deck-card" href="/magnific" data-index="2" data-cat="freepik"
-               data-eyebrow="CURATED ASSETS" data-title="Magnific (Freepik)"
-               data-desc="Curated vector packs, geometric patterns and contributor assets."
-               data-cta="Explore Magnific" style="--card-accent:#0284c7;--card-glow:rgba(2,132,199,0.42);">
-              <img src="/assets/category-thumbs/freepik.png" alt="Magnific Freepik Showcase" loading="lazy">
-              <div class="deck-card-gloss" aria-hidden="true"></div>
-              <div class="deck-card-overlay">
-                <span class="deck-card-tag" data-count-tag="freepik">Vector Packs</span>
-                <span class="deck-card-open">Open Gallery &rarr;</span>
-              </div>
-            </a>
-
-            <!-- 4. Adobe Stock -->
-            <a class="deck-card" href="/adobe-stock" data-index="3" data-cat="adobe-stock"
-               data-eyebrow="PREMIUM STOCK" data-title="Adobe Stock"
-               data-desc="Commercial abstract 3D waves, textured backgrounds and fluid motion."
-               data-cta="Explore Adobe Stock" style="--card-accent:#f43f5e;--card-glow:rgba(244,63,94,0.42);">
-              <img src="/assets/category-thumbs/adobe-stock.png" alt="Adobe Stock Showcase" loading="lazy">
-              <div class="deck-card-gloss" aria-hidden="true"></div>
-              <div class="deck-card-overlay">
-                <span class="deck-card-tag" data-count-tag="adobe-stock">Commercial 3D</span>
-                <span class="deck-card-open">Open Gallery &rarr;</span>
-              </div>
-            </a>
-
-            <!-- 5. Shutterstock -->
-            <a class="deck-card" href="/shutterstock" data-index="4" data-cat="shutterstock"
-               data-eyebrow="MARKETPLACE COLLECTION" data-title="Shutterstock"
-               data-desc="High-impact editorial textures, dynamic color bursts and stock media."
-               data-cta="Explore Shutterstock" style="--card-accent:#ea580c;--card-glow:rgba(234,88,12,0.42);">
-              <img src="/assets/category-thumbs/shutterstock.png" alt="Shutterstock Showcase" loading="lazy">
-              <div class="deck-card-gloss" aria-hidden="true"></div>
-              <div class="deck-card-overlay">
-                <span class="deck-card-tag" data-count-tag="shutterstock">Global Editorial</span>
-                <span class="deck-card-open">Open Gallery &rarr;</span>
-              </div>
-            </a>
-
-            <!-- 6. Pinterest -->
-            <a class="deck-card" href="/pinterest" data-index="5" data-cat="pinterest"
-               data-eyebrow="INSPIRATION &amp; TRENDS" data-title="Pinterest"
-               data-desc="Trending aesthetic pins, geometric spiral art and creative inspiration."
-               data-cta="Explore Pinterest" style="--card-accent:#e11d48;--card-glow:rgba(225,29,72,0.42);">
-              <img src="/assets/category-thumbs/pinterest.png" alt="Pinterest Showcase" loading="lazy">
-              <div class="deck-card-gloss" aria-hidden="true"></div>
-              <div class="deck-card-overlay">
-                <span class="deck-card-tag" data-count-tag="pinterest">Aesthetic Viral</span>
-                <span class="deck-card-open">Open Gallery &rarr;</span>
-              </div>
-            </a>
-
-            <div class="deck-floor-shadow" aria-hidden="true"></div>
-          </div>
-
-          <!-- Vertical Dot Rail (matches reference video) -->
-          <div class="deck-dots" id="deck-dots" role="tablist" aria-label="Category stack navigation">
-            <button class="deck-dot is-active" data-index="0" aria-label="All Designs" type="button"></button>
-            <button class="deck-dot" data-index="1" aria-label="Illustrations" type="button"></button>
-            <button class="deck-dot" data-index="2" aria-label="Magnific (Freepik)" type="button"></button>
-            <button class="deck-dot" data-index="3" aria-label="Adobe Stock" type="button"></button>
-            <button class="deck-dot" data-index="4" aria-label="Shutterstock" type="button"></button>
-            <button class="deck-dot" data-index="5" aria-label="Pinterest" type="button"></button>
-          </div>
-        </div>
-
-        <!-- Bottom Action & Controls -->
-        <div class="deck-controls">
-          <button class="deck-nav-btn" id="deck-prev" type="button" aria-label="Previous category">&larr;</button>
-          <a class="btn red deck-cta-btn" id="deck-cta" href="/designs">Explore Archive &rarr;</a>
-          <button class="deck-nav-btn" id="deck-next" type="button" aria-label="Next category">&rarr;</button>
-        </div>
-        <div class="deck-scroll-hint" id="deck-scroll-hint">Scroll or click cards to cycle through platforms</div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="eyebrow">Portfolio Collections</div>
+        <h2 class="h2">Explore Design Categories</h2>
       </div>
+      <p class="sub">Browse the full collection across all platforms, styles and creative formats.</p>
+    </div>
+
+    <div class="cat-grid">
+      <a class="cat-card cat-card-wide reveal" href="/designs" data-cat="all" style="--card-accent:#e11d2e;--card-glow:rgba(225,29,46,0.42);">
+        <img src="/assets/category-thumbs/all.png" alt="All Designs Showcase" loading="eager">
+        <div class="cat-card-gloss" aria-hidden="true"></div>
+        <div class="cat-card-body">
+          <span class="cat-card-tag" data-count-tag="all">All Categories</span>
+          <h3>All Designs</h3>
+          <p>Browse the full collection across all platforms, styles and creative formats.</p>
+          <span class="cat-card-open">Open Gallery &rarr;</span>
+        </div>
+      </a>
+
+      <a class="cat-card reveal" href="/illustrations" data-cat="illustrations" style="--card-accent:#a855f7;--card-glow:rgba(168,85,247,0.42);">
+        <img src="/assets/category-thumbs/illustrations.png" alt="Illustrations Showcase" loading="lazy">
+        <div class="cat-card-gloss" aria-hidden="true"></div>
+        <div class="cat-card-body">
+          <span class="cat-card-tag" data-count-tag="illustrations">Master Prompts</span>
+          <h3>Illustrations</h3>
+          <p>Character concepts, vibrant neon vector sets and master AI prompts.</p>
+          <span class="cat-card-open">Open Gallery &rarr;</span>
+        </div>
+      </a>
+
+      <a class="cat-card reveal" href="/magnific" data-cat="freepik" style="--card-accent:#0284c7;--card-glow:rgba(2,132,199,0.42);">
+        <img src="/assets/category-thumbs/freepik.png" alt="Magnific Freepik Showcase" loading="lazy">
+        <div class="cat-card-gloss" aria-hidden="true"></div>
+        <div class="cat-card-body">
+          <span class="cat-card-tag" data-count-tag="freepik">Vector Packs</span>
+          <h3>Magnific (Freepik)</h3>
+          <p>Curated vector packs, geometric patterns and contributor assets.</p>
+          <span class="cat-card-open">Open Gallery &rarr;</span>
+        </div>
+      </a>
+
+      <a class="cat-card reveal" href="/adobe-stock" data-cat="adobe-stock" style="--card-accent:#f43f5e;--card-glow:rgba(244,63,94,0.42);">
+        <img src="/assets/category-thumbs/adobe-stock.png" alt="Adobe Stock Showcase" loading="lazy">
+        <div class="cat-card-gloss" aria-hidden="true"></div>
+        <div class="cat-card-body">
+          <span class="cat-card-tag" data-count-tag="adobe-stock">Commercial 3D</span>
+          <h3>Adobe Stock</h3>
+          <p>Commercial abstract 3D waves, textured backgrounds and fluid motion.</p>
+          <span class="cat-card-open">Open Gallery &rarr;</span>
+        </div>
+      </a>
+
+      <a class="cat-card reveal" href="/shutterstock" data-cat="shutterstock" style="--card-accent:#ea580c;--card-glow:rgba(234,88,12,0.42);">
+        <img src="/assets/category-thumbs/shutterstock.png" alt="Shutterstock Showcase" loading="lazy">
+        <div class="cat-card-gloss" aria-hidden="true"></div>
+        <div class="cat-card-body">
+          <span class="cat-card-tag" data-count-tag="shutterstock">Global Editorial</span>
+          <h3>Shutterstock</h3>
+          <p>High-impact editorial textures, dynamic color bursts and stock media.</p>
+          <span class="cat-card-open">Open Gallery &rarr;</span>
+        </div>
+      </a>
+
+      <a class="cat-card reveal" href="/pinterest" data-cat="pinterest" style="--card-accent:#e11d48;--card-glow:rgba(225,29,72,0.42);">
+        <img src="/assets/category-thumbs/pinterest.png" alt="Pinterest Showcase" loading="lazy">
+        <div class="cat-card-gloss" aria-hidden="true"></div>
+        <div class="cat-card-body">
+          <span class="cat-card-tag" data-count-tag="pinterest">Aesthetic Viral</span>
+          <h3>Pinterest</h3>
+          <p>Trending aesthetic pins, geometric spiral art and creative inspiration.</p>
+          <span class="cat-card-open">Open Gallery &rarr;</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>

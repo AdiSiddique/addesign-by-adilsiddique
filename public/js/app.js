@@ -519,122 +519,8 @@
       if (!reduce) rafId = requestAnimationFrame(scrubLoop);
     })();
 
-    // 3D Scroll-Driven Stacked Card Deck (Reference Video Style)
-    var track = $('#deck-scroll-track');
-    var deckCards = $$('.deck-card');
-    var deckDots = $$('.deck-dot');
-    var deckEyebrow = $('#deck-eyebrow');
-    var deckTitle = $('#deck-title');
-    var deckDesc = $('#deck-desc');
-    var deckHeader = $('#deck-active-header');
-    var deckCta = $('#deck-cta');
-    var btnPrev = $('#deck-prev');
-    var btnNext = $('#deck-next');
-
-    if (track && deckCards.length) {
-      var activeIndex = 0;
-      var totalCards = deckCards.length;
-
-      function applyDeckState(idx, animateHeader) {
-        idx = Math.max(0, Math.min(totalCards - 1, idx));
-        var changed = (idx !== activeIndex);
-        activeIndex = idx;
-
-        deckCards.forEach(function (c, i) {
-          var rel = i - activeIndex;
-          c.classList.toggle('is-active', rel === 0);
-          c.classList.toggle('is-past', rel < 0);
-          if (rel >= 0) {
-            c.style.setProperty('--rel', rel);
-            c.style.zIndex = 20 - rel;
-            c.style.opacity = rel === 0 ? 1 : Math.max(0.28, 1 - rel * 0.13);
-            c.style.filter = rel === 0 ? 'none' : 'brightness(' + Math.max(0.5, 1 - rel * 0.09) + ')';
-          }
-        });
-
-        deckDots.forEach(function (d, i) {
-          d.classList.toggle('is-active', i === activeIndex);
-        });
-
-        if (btnPrev) btnPrev.disabled = (activeIndex === 0);
-        if (btnNext) btnNext.disabled = (activeIndex === totalCards - 1);
-
-        var curCard = deckCards[activeIndex];
-        if (curCard && (changed || animateHeader === false)) {
-          if (changed && deckHeader && !reduce) {
-            deckHeader.classList.add('is-switching');
-            setTimeout(function () {
-              if (deckEyebrow) deckEyebrow.textContent = curCard.dataset.eyebrow || '';
-              if (deckTitle) deckTitle.textContent = curCard.dataset.title || '';
-              if (deckDesc) deckDesc.textContent = curCard.dataset.desc || '';
-              if (deckCta) {
-                deckCta.href = curCard.getAttribute('href');
-                deckCta.innerHTML = esc(curCard.dataset.cta || 'Explore') + ' &rarr;';
-              }
-              deckHeader.classList.remove('is-switching');
-            }, 130);
-          } else {
-            if (deckEyebrow) deckEyebrow.textContent = curCard.dataset.eyebrow || '';
-            if (deckTitle) deckTitle.textContent = curCard.dataset.title || '';
-            if (deckDesc) deckDesc.textContent = curCard.dataset.desc || '';
-            if (deckCta) {
-              deckCta.href = curCard.getAttribute('href');
-              deckCta.innerHTML = esc(curCard.dataset.cta || 'Explore') + ' &rarr;';
-            }
-          }
-        }
-      }
-
-      function scrollToCardIndex(targetIdx) {
-        targetIdx = Math.max(0, Math.min(totalCards - 1, targetIdx));
-        var rect = track.getBoundingClientRect();
-        var trackTop = window.scrollY + rect.top;
-        var scrollable = Math.max(1, track.offsetHeight - window.innerHeight);
-        var targetRatio = totalCards > 1 ? (targetIdx / (totalCards - 1)) : 0;
-        var targetY = trackTop + targetRatio * scrollable;
-        window.scrollTo({ top: targetY, behavior: reduce ? 'auto' : 'smooth' });
-        applyDeckState(targetIdx);
-      }
-
-      var scrollTicking = false;
-      function onScrollDeck() {
-        if (scrollTicking) return;
-        scrollTicking = true;
-        requestAnimationFrame(function () {
-          scrollTicking = false;
-          var rect = track.getBoundingClientRect();
-          var scrollable = Math.max(1, track.offsetHeight - window.innerHeight);
-          var scrolled = Math.max(0, Math.min(scrollable, -rect.top));
-          var ratio = scrolled / scrollable;
-          var idx = Math.min(totalCards - 1, Math.floor(ratio * totalCards * 0.999));
-          if (idx !== activeIndex) applyDeckState(idx, true);
-        });
-      }
-
-      window.addEventListener('scroll', onScrollDeck, { passive: true });
-      applyDeckState(0, false);
-
-      // Click on stacked cards: bring to front if behind, navigate if already active
-      deckCards.forEach(function (cardEl, i) {
-        cardEl.addEventListener('click', function (e) {
-          if (i !== activeIndex) {
-            e.preventDefault();
-            scrollToCardIndex(i);
-          }
-        });
-      });
-
-      deckDots.forEach(function (dot, i) {
-        dot.addEventListener('click', function () {
-          scrollToCardIndex(i);
-        });
-      });
-
-      if (btnPrev) btnPrev.addEventListener('click', function () { scrollToCardIndex(activeIndex - 1); });
-      if (btnNext) btnNext.addEventListener('click', function () { scrollToCardIndex(activeIndex + 1); });
-    }
-
-    // Dynamic count update from meta if available
+    // Category grid: dynamic count tags from meta if available
+    var catCards = $$('.cat-card');
     getJSON('/data/meta.json').then(function (m) {
       if (m && m.counts) {
         var map = {
@@ -645,7 +531,7 @@
           shutterstock: m.counts.shutterstock ? (m.counts.shutterstock + ' Sets') : 'Stock Media',
           pinterest: m.counts.pinterest ? (m.counts.pinterest + ' Pins') : 'Pins & Ideas'
         };
-        deckCards.forEach(function (c) {
+        catCards.forEach(function (c) {
           var catKey = c.dataset.cat;
           var tag = $('[data-count-tag]', c);
           if (tag && map[catKey]) tag.textContent = map[catKey];
