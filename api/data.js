@@ -8,21 +8,26 @@ module.exports = async (req, res) => {
   const { mode, cat, id } = req.query;
   res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=300');
 
+  // SAFETY_CEILING is intentionally much larger than the current catalog size
+  // (so it never silently truncates again as more items get added) while still
+  // bounding the query so a runaway catalog can't blow up the response.
+  const SAFETY_CEILING = 5000;
+
   if (mode === 'latest') {
-    const [list, visible] = await Promise.all([items.listPublished(null, 96), items.getCategoryVisibility()]);
-    return res.status(200).json(list.filter(it => visible[it.cat]).slice(0, 48));
+    const [list, visible] = await Promise.all([items.listPublished(null, SAFETY_CEILING), items.getCategoryVisibility()]);
+    return res.status(200).json(list.filter(it => visible[it.cat]));
   }
 
   if (mode === 'cat') {
     let targetCat = cat === 'magnific' ? 'freepik' : cat;
     if (targetCat === 'all' || targetCat === 'designs') {
-      const [list, visible] = await Promise.all([items.listPublished(null, 200), items.getCategoryVisibility()]);
+      const [list, visible] = await Promise.all([items.listPublished(null, SAFETY_CEILING), items.getCategoryVisibility()]);
       return res.status(200).json(list.filter(it => visible[it.cat]));
     }
     if (!items.CATS[targetCat]) return res.status(404).json([]);
     const visible = await items.getCategoryVisibility();
     if (!visible[targetCat]) return res.status(200).json([]);
-    return res.status(200).json(await items.listPublished(targetCat, 1000));
+    return res.status(200).json(await items.listPublished(targetCat, SAFETY_CEILING));
   }
 
   if (mode === 'item') {
