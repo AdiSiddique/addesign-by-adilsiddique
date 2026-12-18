@@ -3,17 +3,22 @@ const { siteOrigin, esc } = require('../lib/shell');
 
 module.exports = async (req, res) => {
   const origin = siteOrigin(req);
-  const [all, visible] = await Promise.all([items.listPublished(null, 2000), items.getCategoryVisibility()]);
+  // SAFETY_CEILING-sized limit (matches api/data.js) so this never silently
+  // truncates the sitemap as the catalog grows past the old 2000 cap.
+  const [all, visible] = await Promise.all([items.listPublished(null, 5000), items.getCategoryVisibility()]);
   const visibleCats = items.CAT_IDS.filter(c => visible[c]);
   const staticUrls = ['/'].concat(visibleCats.map(c => '/' + c));
-  const itemUrls = all.filter(it => visible[it.cat]).map(it => '/' + it.cat + '/' + encodeURIComponent(it.id));
+  const publishedItems = all.filter(it => visible[it.cat]);
+  const itemUrls = publishedItems.map(it => ({ loc: '/' + it.cat + '/' + encodeURIComponent(it.id), lastmod: it.date }));
 
-  const urls = staticUrls.concat(itemUrls).map(u =>
-    `<url><loc>${esc(origin + u)}</loc></url>`).join('\n');
+  const staticXml = staticUrls.map(u => `<url><loc>${esc(origin + u)}</loc></url>`).join('\n');
+  const itemXml = itemUrls.map(u =>
+    `<url><loc>${esc(origin + u.loc)}</loc>${u.lastmod ? `<lastmod>${esc(u.lastmod)}</lastmod>` : ''}</url>`).join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls}
+${staticXml}
+${itemXml}
 </urlset>`;
 
   res.setHeader('Content-Type', 'application/xml; charset=utf-8');

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://addesign-porfolio.vercel.app/sitemap.xml
+Sitemap: https://addesign-by-adilsiddique.vercel.app/sitemap.xml
