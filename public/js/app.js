@@ -335,9 +335,27 @@
       hero.classList.add('anim-shimmer');
     }, totalDrawTime);
 
-    // Phase 2: Cutout Subject (Adil) slides up with red rim backlight
+    // Phase 2: Cutout Subject (Adil) slides up with Clip 1 intro animation
+    var heroVid = $('#hero-intro-video');
+    if (heroVid) {
+      if (reduce) {
+        heroVid.classList.add('is-hidden');
+      } else {
+        var markHeroVidReady = function () { heroVid.classList.add('is-ready'); };
+        if (heroVid.readyState >= 2) markHeroVidReady();
+        else heroVid.addEventListener('loadeddata', markHeroVidReady, { once: true });
+        try { heroVid.pause(); heroVid.currentTime = 0; } catch (e) {}
+      }
+    }
     heroTimeout(function () {
       hero.classList.add('anim-person');
+      if (heroVid && !reduce) {
+        try {
+          heroVid.currentTime = 0;
+          var p = heroVid.play();
+          if (p && p.catch) p.catch(function () {});
+        } catch (e) {}
+      }
     }, totalDrawTime + 100);
 
     // Phase 3: "Hello, I'm" cursive handwriting
@@ -443,6 +461,81 @@
         startHeroTimeline();
       });
     }
+
+    // Sequential Scroll-Animated Studio Story (Clip 2 -> Clip 3 -> Clip 4)
+    (function initScrollStory() {
+      var storyTrack = $('#story-track');
+      if (!storyTrack) return;
+      var storyVideos = [$('#story-vid-0'), $('#story-vid-1'), $('#story-vid-2')];
+      var storyPanels = $$('.story-panel', storyTrack);
+      var storyDots = $$('.story-dot', storyTrack);
+      var progressFill = $('#story-progress-fill');
+      var targetTimes = [0, 0, 0];
+      var currentStep = 0;
+      var rafId = null;
+
+      function setChapter(step) {
+        currentStep = step;
+        storyVideos.forEach(function (v, idx) {
+          if (v) v.classList.toggle('is-active', idx === step);
+        });
+        storyPanels.forEach(function (p, idx) {
+          p.classList.toggle('is-active', idx === step);
+        });
+        storyDots.forEach(function (d, idx) {
+          d.classList.toggle('is-active', idx === step);
+        });
+      }
+
+      function updateStoryScroll() {
+        var rect = storyTrack.getBoundingClientRect();
+        var scrollable = Math.max(1, storyTrack.offsetHeight - window.innerHeight);
+        var scrolled = Math.max(0, Math.min(scrollable, -rect.top));
+        var ratio = scrolled / scrollable;
+
+        if (progressFill) progressFill.style.width = (ratio * 100).toFixed(2) + '%';
+
+        // 3 sequential chapters: [0..0.333], [0.333..0.666], [0.666..1.0]
+        var seg = 1 / 3;
+        var step = Math.min(2, Math.floor(ratio * 3 * 0.999));
+        if (step !== currentStep) setChapter(step);
+
+        var localProg = Math.max(0, Math.min(1, (ratio - step * seg) / seg));
+        var activeVid = storyVideos[step];
+        if (activeVid && activeVid.duration && !isNaN(activeVid.duration)) {
+          targetTimes[step] = localProg * Math.max(0.1, activeVid.duration - 0.05);
+        }
+      }
+
+      function scrubLoop() {
+        if (!reduce) {
+          var v = storyVideos[currentStep];
+          if (v && v.readyState >= 2 && v.duration && !v.seeking) {
+            var diff = targetTimes[currentStep] - v.currentTime;
+            if (Math.abs(diff) > 0.03) {
+              try {
+                v.currentTime = v.currentTime + diff * 0.25;
+              } catch (e) {}
+            }
+          }
+        }
+        rafId = requestAnimationFrame(scrubLoop);
+      }
+
+      storyDots.forEach(function (dot, idx) {
+        dot.addEventListener('click', function () {
+          var rect = storyTrack.getBoundingClientRect();
+          var trackTop = window.scrollY + rect.top;
+          var scrollable = Math.max(1, storyTrack.offsetHeight - window.innerHeight);
+          var targetRatio = (idx + 0.15) / 3;
+          window.scrollTo({ top: trackTop + targetRatio * scrollable, behavior: reduce ? 'auto' : 'smooth' });
+        });
+      });
+
+      window.addEventListener('scroll', updateStoryScroll, { passive: true });
+      updateStoryScroll();
+      if (!reduce) rafId = requestAnimationFrame(scrubLoop);
+    })();
 
     // 3D Scroll-Driven Stacked Card Deck (Reference Video Style)
     var track = $('#deck-scroll-track');
