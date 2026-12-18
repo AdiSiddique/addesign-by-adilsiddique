@@ -100,6 +100,7 @@
       dd +
       a('/pinterest', 'pinterest', 'Pinterest') +
       a('/clients', 'clients', 'Clients') +
+      a('/scripts', 'scripts', 'Scripts') +
       a('/premium', 'premium', 'Premium');
     $('#site-header').innerHTML =
       '<div class="wrap"><a class="logo" href="/" aria-label="Home">AD<b>DESIGN</b></a>' +
